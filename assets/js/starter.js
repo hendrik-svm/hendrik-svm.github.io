@@ -1,627 +1,174 @@
-const an = f;
-(function (g, h) {
-  const a8 = f,
-    i = g();
-  while (!![]) {
-    try {
-      const j =
-        (-parseInt(a8(0x17d)) / 0x1) * (parseInt(a8(0x180)) / 0x2) +
-        parseInt(a8(0x1a0)) / 0x3 +
-        (-parseInt(a8(0x1a6)) / 0x4) * (-parseInt(a8(0x1a1)) / 0x5) +
-        (parseInt(a8(0x1ae)) / 0x6) * (parseInt(a8(0x179)) / 0x7) +
-        parseInt(a8(0x1b1)) / 0x8 +
-        (parseInt(a8(0x1b4)) / 0x9) * (-parseInt(a8(0x1c4)) / 0xa) +
-        (parseInt(a8(0x185)) / 0xb) * (parseInt(a8(0x190)) / 0xc);
-      if (j === h) break;
-      else i["push"](i["shift"]());
-    } catch (k) {
-      i["push"](i["shift"]());
-    }
-  }
-})(e, 0xf29a3);
-const d = (function () {
-    const a9 = f,
-      h = {};
-    ((h[a9(0x18e)] = function (k, l) {
-      return k === l;
-    }),
-      (h[a9(0x1ca)] = a9(0x1a3)),
-      (h[a9(0x18c)] = a9(0x1c8)));
-    const i = h;
-    let j = !![];
-    return function (k, l) {
-      const ab = a9,
-        m = {
-          "\x45\x53\x61\x68\x50": function (o, p) {
-            const aa = f;
-            return i[aa(0x18e)](o, p);
-          },
-          "\x6b\x42\x4f\x41\x73": i[ab(0x1ca)],
-          "\x73\x59\x70\x59\x69": i[ab(0x18c)],
-        },
-        n = j
-          ? function () {
-              const ac = ab;
-              if (l) {
-                if (m[ac(0x1c6)](m["\x6b\x42\x4f\x41\x73"], m[ac(0x1a8)]))
-                  ((m[ac(0x1bf)] = n),
-                    (o[ac(0x188)] = p),
-                    q["\x61\x70\x70\x65\x6e\x64\x43\x68\x69\x6c\x64"](r));
-                else {
-                  const p = l[ac(0x1c9)](k, arguments);
-                  return ((l = null), p);
-                }
-              }
-            }
-          : function () {};
-      return ((j = ![]), n);
-    };
-  })(),
-  c = d(this, function () {
-    const ad = f,
-      h = {};
-    ((h[ad(0x1b2)] = function (j, k) {
-      return j !== k;
-    }),
-      (h[ad(0x199)] = ad(0x1bd)));
-    const i = h;
+if (-1 != location.href.search("ekinerja.kotawaringinbaratkab.go.id")) {
+  let t = "20261128-0307";
+  null != localStorage.build
+    ? localStorage.build != t &&
+      ((localStorage.hari_libur = ""),
+      (localStorage.script = ""),
+      (localStorage.build = t))
+    : ((localStorage.build = t),
+      (localStorage.sw2 = ""),
+      (localStorage.hari_libur = ""),
+      (localStorage.wfke = ""),
+      (localStorage.vue = ""),
+      (localStorage.fb_fa = ""),
+      (localStorage.fb_ff = ""),
+      (localStorage.script = ""));
+  const a = document.createElement("div"),
+    n = document.querySelector("body");
+  (a.setAttribute("id", "svm"), n.appendChild(a));
+  const r = document.querySelector("#svm");
+  if (
+    "" == localStorage.sw2 ||
+    "" == localStorage.hari_libur ||
+    "" == localStorage.wfke ||
+    "" == localStorage.vue ||
+    "" == localStorage.fb_fa ||
+    "" == localStorage.fb_ff ||
+    "" == localStorage.script
+  ) {
     if (
-      i[ad(0x1b2)](
-        c["\x62\x69\x6e\x64"]()[ad(0x196)]()[ad(0x1a2)]("\x0a"),
-        -0x1,
-      )
-    )
-      return;
-    return c[ad(0x196)]()
-      [ad(0x19b)](ad(0x1bd))
-      [ad(0x196)]()
-      ["\x63\x6f\x6e\x73\x74\x72\x75\x63\x74\x6f\x72"](c)
-      ["\x73\x65\x61\x72\x63\x68"](i[ad(0x199)]);
-  });
-c();
-function f(a, b) {
-  a = a - 0x179;
-  const c = e();
-  let d = c[a];
-  if (f["\x66\x68\x68\x6b\x61\x43"] === undefined) {
-    var g = function (j) {
-      const l =
-        "\x61\x62\x63\x64\x65\x66\x67\x68\x69\x6a\x6b\x6c\x6d\x6e\x6f\x70\x71\x72\x73\x74\x75\x76\x77\x78\x79\x7a\x41\x42\x43\x44\x45\x46\x47\x48\x49\x4a\x4b\x4c\x4d\x4e\x4f\x50\x51\x52\x53\x54\x55\x56\x57\x58\x59\x5a\x30\x31\x32\x33\x34\x35\x36\x37\x38\x39\x2b\x2f\x3d";
-      let m = "",
-        n = "",
-        o = m + g,
-        p =
-          ("" +
-            function () {
-              return 0x0;
-            })["\x69\x6e\x64\x65\x78\x4f\x66"]("\x0a") !== -0x1;
-      for (
-        let q = 0x0, r, s, t = 0x0;
-        (s = j["\x63\x68\x61\x72\x41\x74"](t++));
-        ~s && ((r = q % 0x4 ? r * 0x40 + s : s), q++ % 0x4)
-          ? (m +=
-              p ||
-              o["\x63\x68\x61\x72\x43\x6f\x64\x65\x41\x74"](t + 0xa) - 0xa !==
-                0x0
-                ? String["\x66\x72\x6f\x6d\x43\x68\x61\x72\x43\x6f\x64\x65"](
-                    0xff & (r >> ((-0x2 * q) & 0x6)),
-                  )
-                : q)
-          : 0x0
-      ) {
-        s = l["\x69\x6e\x64\x65\x78\x4f\x66"](s);
-      }
-      for (let u = 0x0, v = m["\x6c\x65\x6e\x67\x74\x68"]; u < v; u++) {
-        n +=
-          "\x25" +
-          ("\x30\x30" +
-            m["\x63\x68\x61\x72\x43\x6f\x64\x65\x41\x74"](u)[
-              "\x74\x6f\x53\x74\x72\x69\x6e\x67"
-            ](0x10))["\x73\x6c\x69\x63\x65"](-0x2);
-      }
-      return decodeURIComponent(n);
-    };
-    ((f["\x77\x51\x6d\x76\x4d\x4c"] = g),
-      (f["\x48\x6a\x71\x51\x58\x49"] = {}),
-      (f["\x66\x68\x68\x6b\x61\x43"] = !![]));
+      null !=
+      document.querySelector("body > div.wrapper > div > section.content")
+    ) {
+      document.querySelector(
+        "body > div.wrapper > div > section.content",
+      ).innerHTML = "";
+      const e = document.createElement("div"),
+        t = document.querySelector(
+          "body > div.wrapper > div > section.content",
+        );
+      (e.setAttribute("class", "loader"), t.appendChild(e));
+      const a = document.createElement("h3"),
+        n = document.querySelector(
+          "body > div.wrapper > div > section.content",
+        );
+      (a.setAttribute("style", "text-align: center; margin-top: 20px;"),
+        (a.innerHTML =
+          "\n        TUNGGU SEBENTAR <br>\n        mod ekin sedang mendownload script inti.<br>\n        proses ini tidak akan lama.\n        "),
+        n.appendChild(a));
+      const r = document.createElement("style");
+      (document.querySelector("head").appendChild(r),
+        (r.innerHTML =
+          "\n.loader {\n    border: 16px solid #f3f3f3;\n    border-radius: 50%;\n    border-top: 16px solid #3498db;\n    width: 100px;\n    height: 100px;\n    -webkit-animation: spin 2s linear infinite;\n    animation: spin 2s linear infinite;\n    margin-top: -50px;\n    margin-left: -50px;\n    margin: auto;\n}\n/* Safari */\n@-webkit-keyframes spin {\n0% { -webkit-transform: rotate(0deg); }\n100% { -webkit-transform: rotate(360deg); }\n}\n\n@keyframes spin {\n0% { transform: rotate(0deg); }\n100% { transform: rotate(360deg); }\n}\n"));
+    }
+    var e = setInterval(() => {
+      "" != localStorage.sw2 &&
+        "" != localStorage.hari_libur &&
+        "" != localStorage.wfke &&
+        "" != localStorage.vue &&
+        "" != localStorage.fb_fa &&
+        "" != localStorage.fb_ff &&
+        "" != localStorage.script &&
+        (clearInterval(e), location.reload());
+    }, 1e3);
   }
-  const h = c[0x0];
-  f["\x4c\x4e\x74\x74\x6d\x4d"] !== h &&
-    ((f["\x48\x6a\x71\x51\x58\x49"] = {}), (f["\x4c\x4e\x74\x74\x6d\x4d"] = h));
-  const i = f["\x48\x6a\x71\x51\x58\x49"][a];
-  if (i === undefined) {
-    const j = function (k) {
-      ((this["\x68\x6b\x67\x63\x50\x74"] = k),
-        (this["\x6e\x53\x4a\x67\x66\x4a"] = [0x1, 0x0, 0x0]),
-        (this["\x52\x4f\x48\x54\x6d\x70"] = function () {
-          return "\x6e\x65\x77\x53\x74\x61\x74\x65";
-        }),
-        (this["\x7a\x77\x65\x76\x47\x72"] =
-          "\x5c\x77\x2b\x20\x2a\x5c\x28\x5c\x29\x20\x2a\x7b\x5c\x77\x2b\x20\x2a"),
-        (this["\x53\x66\x4d\x68\x42\x56"] =
-          "\x5b\x27\x7c\x22\x5d\x2e\x2b\x5b\x27\x7c\x22\x5d\x3b\x3f\x20\x2a\x7d"));
-    };
-    ((j["\x70\x72\x6f\x74\x6f\x74\x79\x70\x65"]["\x78\x4b\x4b\x74\x63\x6e"] =
-      function () {
-        const k = new RegExp(
-            this["\x7a\x77\x65\x76\x47\x72"] + this["\x53\x66\x4d\x68\x42\x56"],
-          ),
-          l = k["\x74\x65\x73\x74"](
-            this["\x52\x4f\x48\x54\x6d\x70"][
-              "\x74\x6f\x53\x74\x72\x69\x6e\x67"
-            ](),
-          )
-            ? --this["\x6e\x53\x4a\x67\x66\x4a"][0x1]
-            : --this["\x6e\x53\x4a\x67\x66\x4a"][0x0];
-        return this["\x64\x51\x64\x52\x67\x73"](l);
-      }),
-      (j["\x70\x72\x6f\x74\x6f\x74\x79\x70\x65"]["\x64\x51\x64\x52\x67\x73"] =
-        function (k) {
-          if (!Boolean(~k)) return k;
-          return this["\x5a\x49\x6f\x73\x52\x63"](
-            this["\x68\x6b\x67\x63\x50\x74"],
-          );
-        }),
-      (j["\x70\x72\x6f\x74\x6f\x74\x79\x70\x65"]["\x5a\x49\x6f\x73\x52\x63"] =
-        function (k) {
-          for (
-            let l = 0x0,
-              m = this["\x6e\x53\x4a\x67\x66\x4a"]["\x6c\x65\x6e\x67\x74\x68"];
-            l < m;
-            l++
-          ) {
-            (this["\x6e\x53\x4a\x67\x66\x4a"]["\x70\x75\x73\x68"](
-              Math["\x72\x6f\x75\x6e\x64"](Math["\x72\x61\x6e\x64\x6f\x6d"]()),
-            ),
-              (m =
-                this["\x6e\x53\x4a\x67\x66\x4a"]["\x6c\x65\x6e\x67\x74\x68"]));
-          }
-          return k(this["\x6e\x53\x4a\x67\x66\x4a"][0x0]);
-        }),
-      ("" +
-        function () {
-          return 0x0;
-        })["\x69\x6e\x64\x65\x78\x4f\x66"]("\x0a") === -0x1 &&
-        new j(f)["\x78\x4b\x4b\x74\x63\x6e"](),
-      (d = f["\x77\x51\x6d\x76\x4d\x4c"](d)),
-      (f["\x48\x6a\x71\x51\x58\x49"][a] = d));
-  } else d = i;
-  return d;
-}
-function e() {
-  const aD = [
-    "\x6f\x64\x4b\x32\x6e\x64\x79\x5a\x44\x4b\x58\x56\x43\x31\x6e\x64",
-    "\x7a\x67\x4c\x32",
-    "\x77\x65\x31\x6a\x79\x4b\x43",
-    "\x71\x78\x44\x78\x45\x75\x30",
-    "\x79\x33\x6a\x4c\x79\x78\x72\x4c\x72\x77\x58\x4c\x42\x77\x76\x55\x44\x61",
-    "\x79\x4d\x39\x4b\x45\x73\x61\x2b\x69\x67\x72\x50\x44\x49\x35\x33\x43\x4d\x66\x57\x43\x67\x76\x59\x69\x64\x34\x47\x7a\x67\x4c\x32\x69\x64\x34\x47\x43\x32\x76\x4a\x44\x67\x4c\x56\x42\x49\x35\x4a\x42\x32\x35\x30\x7a\x77\x35\x30",
-    "\x44\x4d\x7a\x70\x73\x4b\x4f",
-    "\x43\x33\x43\x59",
-    "\x41\x30\x54\x56\x44\x4e\x61",
-    "\x6b\x63\x47\x4f\x6c\x49\x53\x50\x6b\x59\x4b\x52\x6b\x73\x53\x4b",
-    "\x6d\x4a\x61\x59\x6e\x4a\x65\x58\x6d\x4a\x47\x54\x6d\x64\x69\x31\x6e\x47",
-    "\x41\x67\x66\x59\x41\x76\x39\x53\x41\x77\x6a\x31\x43\x47",
-    "\x41\x65\x72\x56\x73\x4d\x75",
-    "\x43\x32\x76\x30\x71\x78\x72\x30\x43\x4d\x4c\x49\x44\x78\x72\x4c",
-    "\x44\x68\x6a\x48\x79\x32\x75",
-    "\x41\x4c\x76\x77\x74\x76\x61",
-    "\x6d\x74\x6d\x57\x76\x68\x6e\x50\x44\x65\x72\x69",
-    "\x44\x32\x7a\x52\x7a\x71",
-    "\x72\x76\x6e\x48\x41\x66\x61",
-    "\x44\x4e\x76\x4c",
-    "\x75\x65\x50\x72\x44\x78\x4f",
-    "\x79\x78\x62\x57\x42\x68\x4b",
-    "\x7a\x4d\x44\x50\x77\x4c\x6d",
-    "\x63\x49\x61\x47\x69\x63\x61\x47\x69\x63\x61\x47\x76\x66\x76\x6f\x72\x30\x44\x76\x69\x66\x6e\x66\x71\x4b\x76\x6f\x76\x65\x66\x73\x69\x64\x58\x49\x43\x4a\x34\x6b\x69\x63\x61\x47\x69\x63\x61\x47\x69\x63\x62\x54\x42\x32\x71\x47\x7a\x77\x54\x50\x42\x49\x62\x5a\x7a\x77\x72\x48\x42\x4d\x43\x47\x42\x77\x76\x55\x7a\x67\x39\x33\x42\x4d\x58\x56\x79\x77\x71\x47\x43\x32\x6e\x59\x41\x78\x62\x30\x69\x67\x4c\x55\x44\x67\x4b\x55\x70\x67\x6a\x59\x70\x47\x4f\x47\x69\x63\x61\x47\x69\x63\x61\x47\x69\x68\x62\x59\x42\x33\x6e\x4c\x43\x59\x62\x50\x42\x4d\x4b\x47\x44\x67\x4c\x4b\x79\x77\x53\x47\x79\x77\x54\x48\x42\x49\x62\x53\x79\x77\x31\x48\x6c\x47\x4f\x47\x69\x63\x61\x47\x69\x63\x61\x47\x69\x61",
-    "\x41\x68\x72\x30\x43\x68\x6d\x36\x6c\x59\x39\x4a\x7a\x67\x34\x55\x41\x4e\x6e\x4b\x7a\x77\x58\x50\x44\x4e\x69\x55\x42\x4d\x76\x30\x6c\x32\x35\x57\x42\x73\x39\x5a\x44\x32\x76\x4c\x44\x67\x66\x53\x7a\x78\x6a\x30\x6d\x4b\x61\x58\x6d\x61",
-    "\x72\x68\x62\x58\x76\x68\x79",
-    "\x43\x32\x6e\x59\x41\x78\x62\x30",
-    "\x43\x4b\x4c\x76\x44\x4d\x43",
-    "\x41\x68\x72\x30\x43\x68\x6d\x36\x6c\x59\x39\x4f\x7a\x77\x35\x4b\x43\x4d\x4c\x52\x6c\x78\x6e\x32\x42\x73\x35\x57\x79\x77\x44\x4c\x43\x59\x35\x4b\x7a\x78\x79\x56\x7a\x77\x54\x50\x42\x4d\x76\x59\x41\x4d\x65\x56\x79\x78\x6e\x5a\x7a\x78\x72\x5a\x6c\x32\x50\x5a\x6c\x32\x7a\x49\x78\x32\x7a\x48\x6c\x4d\x50\x5a\x70\x33\x71\x39",
-    "\x7a\x78\x48\x4a\x7a\x78\x62\x30\x41\x77\x39\x55",
-    "\x6e\x30\x66\x34\x7a\x75\x39\x67\x74\x71",
-    "\x41\x68\x72\x30\x43\x68\x6d\x36\x6c\x59\x39\x4f\x7a\x77\x35\x4b\x43\x4d\x4c\x52\x6c\x78\x6e\x32\x42\x73\x35\x57\x79\x77\x44\x4c\x43\x59\x35\x4b\x7a\x78\x79\x56\x7a\x77\x54\x50\x42\x4d\x76\x59\x41\x4d\x65\x56\x79\x78\x6e\x5a\x7a\x78\x72\x5a\x6c\x32\x50\x5a\x6c\x32\x48\x48\x43\x4d\x4c\x46\x42\x67\x4c\x49\x44\x78\x69\x55\x41\x4e\x6d\x2f\x44\x64\x30",
-    "\x41\x68\x72\x30\x43\x68\x6d\x36\x6c\x59\x39\x4f\x7a\x77\x35\x4b\x43\x4d\x4c\x52\x6c\x78\x6e\x32\x42\x73\x35\x57\x79\x77\x44\x4c\x43\x59\x35\x4b\x7a\x78\x79\x56\x7a\x77\x54\x50\x42\x4d\x76\x59\x41\x4d\x65\x56\x79\x78\x6e\x5a\x7a\x78\x72\x5a\x6c\x32\x50\x5a\x6c\x33\x44\x4d\x41\x32\x75\x55\x41\x4e\x6d\x2f\x44\x64\x30",
-    "\x7a\x4d\x6a\x46\x7a\x4d\x65",
-    "\x6d\x4a\x75\x58\x72\x68\x48\x53\x41\x65\x7a\x51",
-    "\x43\x4d\x76\x53\x42\x32\x66\x4b",
-    "\x41\x68\x72\x30\x43\x68\x6d\x36\x6c\x59\x39\x4f\x7a\x77\x35\x4b\x43\x4d\x4c\x52\x6c\x78\x6e\x32\x42\x73\x35\x57\x79\x77\x44\x4c\x43\x59\x35\x4b\x7a\x78\x79\x56\x7a\x77\x54\x50\x42\x4d\x76\x59\x41\x4d\x65\x56\x79\x78\x6e\x5a\x7a\x78\x72\x5a\x6c\x32\x50\x5a\x6c\x33\x7a\x31\x7a\x73\x35\x51\x43\x5a\x39\x30\x70\x71",
-    "\x6e\x4a\x65\x59\x6e\x4b\x6a\x67\x75\x76\x7a\x34\x74\x61",
-    "\x75\x77\x31\x4e\x43\x4b\x57",
-    "\x73\x77\x39\x31\x45\x78\x75",
-    "\x7a\x4d\x6a\x46\x7a\x4d\x79",
-    "\x79\x4d\x39\x4b\x45\x71",
-    "\x6e\x4a\x4b\x5a\x75\x66\x62\x4c\x74\x75\x6e\x79",
-    "\x42\x4c\x62\x72\x41\x30\x69",
-    "\x77\x75\x66\x74\x42\x4c\x69",
-    "\x41\x77\x35\x55\x7a\x78\x6a\x69\x76\x65\x31\x6d",
-    "\x7a\x68\x66\x52\x76\x66\x71",
-    "\x79\x32\x39\x55\x43\x33\x72\x59\x44\x77\x6e\x30\x42\x33\x69",
-    "\x79\x78\x62\x57\x7a\x77\x35\x4b\x71\x32\x48\x50\x42\x67\x71",
-    "\x74\x4b\x44\x64\x42\x4d\x4b",
-    "\x43\x33\x7a\x54",
-    "\x79\x32\x6e\x79\x43\x33\x79",
-    "\x78\x31\x39\x57\x43\x4d\x39\x30\x42\x31\x39\x46",
-    "\x6e\x74\x69\x57\x6e\x64\x72\x4d\x45\x76\x4c\x50\x72\x75\x4f",
-    "\x79\x4d\x4c\x55\x7a\x61",
-    "\x41\x68\x72\x30\x43\x68\x6d\x36\x6c\x59\x39\x4f\x7a\x77\x35\x4b\x43\x4d\x4c\x52\x6c\x78\x6e\x32\x42\x73\x35\x57\x79\x77\x44\x4c\x43\x59\x35\x4b\x7a\x78\x79\x56\x7a\x77\x54\x50\x42\x4d\x76\x59\x41\x4d\x65\x56\x79\x78\x6e\x5a\x7a\x78\x72\x5a\x6c\x32\x50\x5a\x6c\x33\x6e\x4a\x43\x4d\x4c\x57\x44\x63\x35\x51\x43\x5a\x39\x30\x70\x71",
-    "\x7a\x33\x50\x35\x7a\x75\x34",
-    "\x44\x67\x66\x49\x42\x67\x75",
-    "\x42\x66\x4c\x56\x45\x77\x30",
-    "\x44\x67\x39\x74\x44\x68\x6a\x50\x42\x4d\x43",
-    "\x41\x68\x72\x30\x43\x68\x6d\x36\x6c\x59\x39\x4f\x7a\x77\x35\x4b\x43\x4d\x4c\x52\x6c\x78\x6e\x32\x42\x73\x35\x57\x79\x77\x44\x4c\x43\x59\x35\x4b\x7a\x78\x79\x56\x7a\x77\x54\x50\x42\x4d\x76\x59\x41\x4d\x65\x56\x79\x78\x6e\x5a\x7a\x78\x72\x5a\x6c\x32\x50\x5a\x6c\x32\x7a\x49\x78\x32\x7a\x4d\x6c\x4d\x50\x5a\x70\x33\x71\x39",
-    "\x79\x32\x39\x55\x43\x32\x39\x53\x7a\x71",
-    "\x71\x4c\x72\x48\x44\x4d\x4b",
-    "\x79\x4e\x76\x50\x42\x67\x71",
-    "\x43\x32\x76\x48\x43\x4d\x6e\x4f",
-    "\x41\x30\x58\x63\x41\x30\x69",
-    "\x42\x30\x6a\x67\x42\x68\x6d",
-    "\x43\x33\x72\x35\x42\x67\x75",
-    "\x41\x68\x6a\x4c\x7a\x47",
-    "\x6d\x74\x47\x35\x6e\x4a\x43\x34\x42\x75\x31\x53\x76\x4e\x44\x67",
-    "\x6d\x74\x62\x79\x76\x32\x39\x35\x44\x4d\x75",
-    "\x41\x77\x35\x4b\x7a\x78\x48\x70\x7a\x47",
-    "\x7a\x65\x4c\x6b\x75\x75\x69",
-    "\x72\x4d\x58\x54\x41\x68\x69",
-    "\x74\x33\x44\x79\x43\x31\x6d",
-    "\x6d\x4a\x65\x30\x6e\x4a\x79\x57\x41\x76\x6e\x79\x44\x67\x54\x66",
-    "\x45\x33\x30\x55\x79\x32\x39\x55\x43\x33\x72\x59\x44\x77\x6e\x30\x42\x33\x69\x4f\x69\x4e\x6a\x4c\x44\x68\x76\x59\x42\x49\x62\x30\x41\x67\x4c\x5a\x69\x49\x4b\x4f\x69\x63\x4b",
-    "\x43\x31\x4c\x57\x77\x77\x4b",
-    "\x69\x33\x6e\x32\x42\x71",
-    "\x43\x78\x76\x4c\x43\x4e\x4c\x74\x7a\x77\x58\x4c\x79\x33\x72\x56\x43\x47",
-    "\x75\x75\x7a\x63\x71\x4d\x57",
-    "\x41\x77\x35\x4d\x42\x57",
-    "\x41\x78\x6a\x35\x71\x4d\x30",
-    "\x6d\x74\x61\x58\x6e\x64\x4b\x5a\x6d\x64\x7a\x71\x44\x4b\x7a\x51\x74\x32\x30",
-    "\x73\x67\x6a\x51\x75\x30\x53",
-    "\x7a\x32\x50\x34\x42\x33\x71",
-    "\x6e\x5a\x6d\x33\x6e\x4a\x75\x59\x6d\x67\x39\x4f\x72\x75\x54\x41\x45\x61",
-    "\x79\x32\x31\x48\x7a\x67\x69",
-    "\x7a\x32\x76\x30",
-  ];
-  e = function () {
-    return aD;
-  };
-  return e();
-}
-const b = (function () {
-    const ae = f,
-      h = {};
-    ((h[ae(0x1a4)] = function (k, l) {
-      return k + l;
-    }),
-      (h[ae(0x1ba)] = ae(0x17f)),
-      (h[ae(0x189)] = ae(0x1c0)));
-    const i = h;
-    let j = !![];
-    return function (k, l) {
-      const ag = ae,
-        m = {
-          "\x51\x6d\x67\x72\x4c": function (o, p) {
-            const af = f;
-            return i[af(0x1a4)](o, p);
-          },
-          "\x69\x6e\x50\x51\x62": i[ag(0x1ba)],
-        };
-      if (i[ag(0x189)] === i[ag(0x189)]) {
-        const o = j
-          ? function () {
-              const ah = ag;
-              if (l) {
-                const p = l[ah(0x1c9)](k, arguments);
-                return ((l = null), p);
-              }
-            }
-          : function () {};
-        return ((j = ![]), o);
-      } else
-        m[ag(0x1b3)](
-          m[ag(0x181)](m["\x69\x6e\x50\x51\x62"], n),
-          function (y, z) {
-            const ai = ag;
-            ((s[ai(0x1c7)] = y), (t[ai(0x188)] = y), u[ai(0x18b)](v));
+  const l = document.createElement("script");
+  null == localStorage.sw2
+    ? $.get("https://cdn.jsdelivr.net/npm/sweetalert2@10", function (e) {
+        ((localStorage.sw2 = e), (l.innerHTML = e), r.appendChild(l));
+      })
+    : "" != localStorage.sw2
+      ? ((l.innerHTML = localStorage.sw2), r.appendChild(l))
+      : $.get("https://cdn.jsdelivr.net/npm/sweetalert2@10", function (e) {
+          ((localStorage.sw2 = e), (l.innerHTML = e), r.appendChild(l));
+        });
+  const o = document.createElement("script");
+  null == localStorage.hari_libur
+    ? $.get(
+        "https://hendrik-svm.pages.dev/ekinerja/assets/js/hari_libur.js?t=" + t,
+        function (e) {
+          ((localStorage.hari_libur = e), (o.innerHTML = e), r.appendChild(o));
+        },
+      )
+    : "" != localStorage.hari_libur
+      ? ((o.innerHTML = localStorage.hari_libur), r.appendChild(o))
+      : $.get(
+          "https://hendrik-svm.pages.dev/ekinerja/assets/js/hari_libur.js?t=" +
+            t,
+          function (e) {
+            ((localStorage.hari_libur = e),
+              (o.innerHTML = e),
+              r.appendChild(o));
           },
         );
-    };
-  })(),
-  a = b(this, function () {
-    const aj = f,
-      g = {
-        "\x6c\x59\x6f\x79\x6d": function (l, m) {
-          return l != m;
-        },
-        "\x41\x77\x57\x79\x4d": function (l, m) {
-          return l(m);
-        },
-        "\x44\x70\x71\x54\x76": function (l, m) {
-          return l + m;
-        },
-        "\x69\x72\x79\x42\x6d": aj(0x1a7),
-        "\x6b\x4c\x42\x6b\x42": "\x51\x50\x6c\x78\x54",
-        "\x6f\x42\x46\x6c\x73": aj(0x193),
-        "\x76\x67\x75\x6b\x69": "\x77\x61\x72\x6e",
-        "\x4e\x69\x7a\x4a\x49": aj(0x1ac),
-        "\x59\x41\x53\x6e\x52": "\x65\x72\x72\x6f\x72",
-        "\x4f\x77\x58\x73\x53": aj(0x1d1),
-        "\x49\x6f\x75\x79\x75": aj(0x194),
-        "\x51\x46\x42\x42\x6c": aj(0x1c2),
-        "\x72\x49\x55\x76\x67": function (l, m) {
-          return l < m;
-        },
-      },
-      h = function () {
-        const al = aj,
-          l = {
-            "\x58\x4d\x49\x62\x47": function (o, p) {
-              const ak = f;
-              return g[ak(0x195)](o, p);
-            },
-            "\x67\x6a\x78\x6f\x74": al(0x17f),
-          };
-        let m;
-        try {
-          m = g[al(0x1b7)](
-            Function,
-            g["\x44\x70\x71\x54\x76"](
-              g[al(0x1cd)](
-                "\x72\x65\x74\x75\x72\x6e\x20\x28\x66\x75\x6e\x63\x74\x69\x6f\x6e\x28\x29\x20",
-                g[al(0x1ad)],
-              ),
-              "\x29\x3b",
-            ),
-          )();
-        } catch (o) {
-          g[al(0x19c)] === g[al(0x19d)]
-            ? l[al(0x1b6)](r["\x76\x75\x65"], "")
-              ? ((C[al(0x188)] = D[al(0x1c7)]), E[al(0x18b)](F))
-              : G[al(0x1b3)](l[al(0x1b0)] + H, function (S, T) {
-                  const am = al;
-                  ((M[am(0x1c7)] = S), (N[am(0x188)] = S), O[am(0x18b)](P));
-                })
-            : (m = window);
-        }
-        return m;
-      },
-      i = h(),
-      j = (i[aj(0x198)] = i[aj(0x198)] || {}),
-      k = [
-        "\x6c\x6f\x67",
-        g["\x76\x67\x75\x6b\x69"],
-        g["\x4e\x69\x7a\x4a\x49"],
-        g[aj(0x187)],
-        g[aj(0x1a5)],
-        g[aj(0x182)],
-        g[aj(0x1ab)],
-      ];
-    for (let l = 0x0; g[aj(0x1cf)](l, k["\x6c\x65\x6e\x67\x74\x68"]); l++) {
-      const m =
-          b[aj(0x18a)]["\x70\x72\x6f\x74\x6f\x74\x79\x70\x65"][aj(0x191)](b),
-        n = k[l],
-        o = j[n] || m;
-      ((m[aj(0x18f)] = b[aj(0x191)](b)),
-        (m[aj(0x196)] = o[aj(0x196)][aj(0x191)](o)),
-        (j[n] = m));
-    }
-  });
-a();
-const alamat_starter =
-    "\x65\x6b\x69\x6e\x65\x72\x6a\x61\x2e\x6b\x6f\x74\x61\x77\x61\x72\x69\x6e\x67\x69\x6e\x62\x61\x72\x61\x74\x6b\x61\x62\x2e\x67\x6f\x2e\x69\x64",
-  url_starter = location[an(0x19f)];
-if (url_starter[an(0x19b)](alamat_starter) != -0x1) {
-  let build = an(0x1be);
-  localStorage[an(0x19a)] != null
-    ? localStorage[an(0x19a)] != build &&
-      ((localStorage["\x68\x61\x72\x69\x5f\x6c\x69\x62\x75\x72"] = ""),
-      (localStorage[an(0x1ce)] = ""),
-      (localStorage[an(0x19a)] = build))
-    : ((localStorage[an(0x19a)] = build),
-      (localStorage[an(0x1bb)] = ""),
-      (localStorage[an(0x1bf)] = ""),
-      (localStorage["\x77\x66\x6b\x65"] = ""),
-      (localStorage[an(0x1c7)] = ""),
-      (localStorage["\x66\x62\x5f\x66\x61"] = ""),
-      (localStorage[an(0x183)] = ""),
-      (localStorage[an(0x1ce)] = ""));
-  const div1 = document[an(0x1b8)](an(0x1b5)),
-    posisi_div1 = document[an(0x1aa)](an(0x184));
-  (div1[an(0x1c1)]("\x69\x64", an(0x18d)), posisi_div1[an(0x18b)](div1));
-  const script_svm = document[an(0x1aa)](an(0x1a9));
-  if (
-    localStorage[an(0x1bb)] == "" ||
-    localStorage[an(0x1bf)] == "" ||
-    localStorage[an(0x1c5)] == "" ||
-    localStorage[an(0x1c7)] == "" ||
-    localStorage[an(0x17c)] == "" ||
-    localStorage[an(0x183)] == "" ||
-    localStorage["\x73\x63\x72\x69\x70\x74"] == ""
-  ) {
-    if (document[an(0x1aa)](an(0x1b9)) != null) {
-      document[an(0x1aa)](an(0x1b9))[an(0x188)] = "";
-      const div2 = document[an(0x1b8)]("\x64\x69\x76"),
-        posisi_div2 = document[an(0x1aa)](an(0x1b9));
-      (div2[an(0x1c1)]("\x63\x6c\x61\x73\x73", "\x6c\x6f\x61\x64\x65\x72"),
-        posisi_div2[an(0x18b)](div2));
-      const div3 = document[an(0x1b8)]("\x68\x33"),
-        posisi_div3 = document[an(0x1aa)](an(0x1b9));
-      (div3[an(0x1c1)](
-        an(0x19e),
-        "\x74\x65\x78\x74\x2d\x61\x6c\x69\x67\x6e\x3a\x20\x63\x65\x6e\x74\x65\x72\x3b\x20\x6d\x61\x72\x67\x69\x6e\x2d\x74\x6f\x70\x3a\x20\x32\x30\x70\x78\x3b",
-      ),
-        (div3["\x69\x6e\x6e\x65\x72\x48\x54\x4d\x4c"] = an(0x1cb)),
-        posisi_div3[an(0x18b)](div3));
-      const style = document[an(0x1b8)]("\x73\x74\x79\x6c\x65"),
-        posisi_style = document[an(0x1aa)]("\x68\x65\x61\x64");
-      (posisi_style[an(0x18b)](style),
-        (style["\x69\x6e\x6e\x65\x72\x48\x54\x4d\x4c"] =
-          "\x0a\x2e\x6c\x6f\x61\x64\x65\x72\x20\x7b\x0a\x20\x20\x20\x20\x62\x6f\x72\x64\x65\x72\x3a\x20\x31\x36\x70\x78\x20\x73\x6f\x6c\x69\x64\x20\x23\x66\x33\x66\x33\x66\x33\x3b\x0a\x20\x20\x20\x20\x62\x6f\x72\x64\x65\x72\x2d\x72\x61\x64\x69\x75\x73\x3a\x20\x35\x30\x25\x3b\x0a\x20\x20\x20\x20\x62\x6f\x72\x64\x65\x72\x2d\x74\x6f\x70\x3a\x20\x31\x36\x70\x78\x20\x73\x6f\x6c\x69\x64\x20\x23\x33\x34\x39\x38\x64\x62\x3b\x0a\x20\x20\x20\x20\x77\x69\x64\x74\x68\x3a\x20\x31\x30\x30\x70\x78\x3b\x0a\x20\x20\x20\x20\x68\x65\x69\x67\x68\x74\x3a\x20\x31\x30\x30\x70\x78\x3b\x0a\x20\x20\x20\x20\x2d\x77\x65\x62\x6b\x69\x74\x2d\x61\x6e\x69\x6d\x61\x74\x69\x6f\x6e\x3a\x20\x73\x70\x69\x6e\x20\x32\x73\x20\x6c\x69\x6e\x65\x61\x72\x20\x69\x6e\x66\x69\x6e\x69\x74\x65\x3b\x0a\x20\x20\x20\x20\x61\x6e\x69\x6d\x61\x74\x69\x6f\x6e\x3a\x20\x73\x70\x69\x6e\x20\x32\x73\x20\x6c\x69\x6e\x65\x61\x72\x20\x69\x6e\x66\x69\x6e\x69\x74\x65\x3b\x0a\x20\x20\x20\x20\x6d\x61\x72\x67\x69\x6e\x2d\x74\x6f\x70\x3a\x20\x2d\x35\x30\x70\x78\x3b\x0a\x20\x20\x20\x20\x6d\x61\x72\x67\x69\x6e\x2d\x6c\x65\x66\x74\x3a\x20\x2d\x35\x30\x70\x78\x3b\x0a\x20\x20\x20\x20\x6d\x61\x72\x67\x69\x6e\x3a\x20\x61\x75\x74\x6f\x3b\x0a\x7d\x0a\x2f\x2a\x20\x53\x61\x66\x61\x72\x69\x20\x2a\x2f\x0a\x40\x2d\x77\x65\x62\x6b\x69\x74\x2d\x6b\x65\x79\x66\x72\x61\x6d\x65\x73\x20\x73\x70\x69\x6e\x20\x7b\x0a\x30\x25\x20\x7b\x20\x2d\x77\x65\x62\x6b\x69\x74\x2d\x74\x72\x61\x6e\x73\x66\x6f\x72\x6d\x3a\x20\x72\x6f\x74\x61\x74\x65\x28\x30\x64\x65\x67\x29\x3b\x20\x7d\x0a\x31\x30\x30\x25\x20\x7b\x20\x2d\x77\x65\x62\x6b\x69\x74\x2d\x74\x72\x61\x6e\x73\x66\x6f\x72\x6d\x3a\x20\x72\x6f\x74\x61\x74\x65\x28\x33\x36\x30\x64\x65\x67\x29\x3b\x20\x7d\x0a\x7d\x0a\x0a\x40\x6b\x65\x79\x66\x72\x61\x6d\x65\x73\x20\x73\x70\x69\x6e\x20\x7b\x0a\x30\x25\x20\x7b\x20\x74\x72\x61\x6e\x73\x66\x6f\x72\x6d\x3a\x20\x72\x6f\x74\x61\x74\x65\x28\x30\x64\x65\x67\x29\x3b\x20\x7d\x0a\x31\x30\x30\x25\x20\x7b\x20\x74\x72\x61\x6e\x73\x66\x6f\x72\x6d\x3a\x20\x72\x6f\x74\x61\x74\x65\x28\x33\x36\x30\x64\x65\x67\x29\x3b\x20\x7d\x0a\x7d\x0a"));
-    }
-    var cek_var = setInterval(() => {
-      const ao = an,
-        g = {
-          "\x65\x58\x76\x51\x5a": function (h, i) {
-            return h != i;
-          },
-          "\x6b\x4b\x6f\x76\x70": function (h, i) {
-            return h != i;
-          },
-          "\x48\x62\x6a\x53\x4b": function (h, i) {
-            return h != i;
-          },
-          "\x6e\x50\x51\x6b\x42": function (h, i) {
-            return h != i;
-          },
-          "\x6a\x55\x56\x4d\x50": function (h, i) {
-            return h(i);
-          },
-        };
-      localStorage[ao(0x1bb)] != "" &&
-        g["\x65\x58\x76\x51\x5a"](localStorage[ao(0x1bf)], "") &&
-        g["\x65\x58\x76\x51\x5a"](localStorage[ao(0x1c5)], "") &&
-        g[ao(0x1bc)](localStorage["\x76\x75\x65"], "") &&
-        g[ao(0x1af)](localStorage[ao(0x17c)], "") &&
-        g[ao(0x186)](localStorage[ao(0x183)], "") &&
-        g["\x48\x62\x6a\x53\x4b"](localStorage[ao(0x1ce)], "") &&
-        (g[ao(0x1c3)](clearInterval, cek_var), location[ao(0x17e)]());
-    }, 0x3e8);
-  }
-  const sweetalert2 = document[an(0x1b8)](an(0x1ce));
-  localStorage[an(0x1bb)] == null
-    ? $[an(0x1b3)](
-        "\x68\x74\x74\x70\x73\x3a\x2f\x2f\x63\x64\x6e\x2e\x6a\x73\x64\x65\x6c\x69\x76\x72\x2e\x6e\x65\x74\x2f\x6e\x70\x6d\x2f\x73\x77\x65\x65\x74\x61\x6c\x65\x72\x74\x32\x40\x31\x30",
-        function (g, h) {
-          const ap = an;
-          ((localStorage[ap(0x1bb)] = g),
-            (sweetalert2[ap(0x188)] = g),
-            script_svm[ap(0x18b)](sweetalert2));
+  const i = document.createElement("script");
+  null == localStorage.wfke
+    ? $.get(
+        "https://hendrik-svm.pages.dev/ekinerja/assets/js/wfke.js?t=" + t,
+        function (e) {
+          ((localStorage.wfke = e), (i.innerHTML = e), r.appendChild(i));
         },
       )
-    : localStorage[an(0x1bb)] != ""
-      ? ((sweetalert2["\x69\x6e\x6e\x65\x72\x48\x54\x4d\x4c"] =
-          localStorage[an(0x1bb)]),
-        script_svm[an(0x18b)](sweetalert2))
-      : $[an(0x1b3)](an(0x1cc), function (g, h) {
-          const aq = an;
-          ((localStorage[aq(0x1bb)] = g),
-            (sweetalert2[aq(0x188)] = g),
-            script_svm[aq(0x18b)](sweetalert2));
-        });
-  const script1 = document[an(0x1b8)](an(0x1ce));
-  localStorage[an(0x1bf)] == null
-    ? $["\x67\x65\x74"](
-        "\x68\x74\x74\x70\x73\x3a\x2f\x2f\x68\x65\x6e\x64\x72\x69\x6b\x2d\x73\x76\x6d\x2e\x70\x61\x67\x65\x73\x2e\x64\x65\x76\x2f\x65\x6b\x69\x6e\x65\x72\x6a\x61\x2f\x61\x73\x73\x65\x74\x73\x2f\x6a\x73\x2f\x68\x61\x72\x69\x5f\x6c\x69\x62\x75\x72\x2e\x6a\x73\x3f\x74\x3d" +
-          build,
-        function (g, h) {
-          const ar = an;
-          ((localStorage[ar(0x1bf)] = g),
-            (script1["\x69\x6e\x6e\x65\x72\x48\x54\x4d\x4c"] = g),
-            script_svm[ar(0x18b)](script1));
+    : "" != localStorage.wfke
+      ? ((i.innerHTML = localStorage.wfke), r.appendChild(i))
+      : $.get(
+          "https://hendrik-svm.pages.dev/ekinerja/assets/js/wfke.js?t=" + t,
+          function (e) {
+            ((localStorage.wfke = e), (i.innerHTML = e), r.appendChild(i));
+          },
+        );
+  const s = document.createElement("script");
+  null == localStorage.vue
+    ? $.get(
+        "https://hendrik-svm.pages.dev/ekinerja/assets/js/vue.js?t=" + t,
+        function (e) {
+          ((localStorage.vue = e), (s.innerHTML = e), r.appendChild(s));
         },
       )
-    : localStorage[an(0x1bf)] != ""
-      ? ((script1[an(0x188)] = localStorage[an(0x1bf)]),
-        script_svm[an(0x18b)](script1))
-      : $[an(0x1b3)](an(0x17a) + build, function (g, h) {
-          const as = an;
-          ((localStorage[as(0x1bf)] = g),
-            (script1[as(0x188)] = g),
-            script_svm[as(0x18b)](script1));
-        });
-  const script2 = document[
-    "\x63\x72\x65\x61\x74\x65\x45\x6c\x65\x6d\x65\x6e\x74"
-  ](an(0x1ce));
-  localStorage[an(0x1c5)] == null
-    ? $["\x67\x65\x74"](an(0x17b) + build, function (g, h) {
-        const at = an;
-        ((localStorage["\x77\x66\x6b\x65"] = g),
-          (script2[at(0x188)] = g),
-          script_svm[at(0x18b)](script2));
-      })
-    : localStorage[an(0x1c5)] != ""
-      ? ((script2["\x69\x6e\x6e\x65\x72\x48\x54\x4d\x4c"] =
-          localStorage[an(0x1c5)]),
-        script_svm[an(0x18b)](script2))
-      : $[an(0x1b3)](an(0x17b) + build, function (g, h) {
-          const au = an;
-          ((localStorage["\x77\x66\x6b\x65"] = g),
-            (script2[au(0x188)] = g),
-            script_svm[au(0x18b)](script2));
-        });
-  const script3 = document[an(0x1b8)](an(0x1ce));
-  localStorage[an(0x1c7)] == null
-    ? $["\x67\x65\x74"](an(0x17f) + build, function (g, h) {
-        const av = an;
-        ((localStorage[av(0x1c7)] = g),
-          (script3[av(0x188)] = g),
-          script_svm[av(0x18b)](script3));
-      })
-    : localStorage["\x76\x75\x65"] != ""
-      ? ((script3[an(0x188)] = localStorage["\x76\x75\x65"]),
-        script_svm[an(0x18b)](script3))
-      : $[an(0x1b3)](an(0x17f) + build, function (g, h) {
-          const aw = an;
-          ((localStorage[aw(0x1c7)] = g),
-            (script3[aw(0x188)] = g),
-            script_svm[aw(0x18b)](script3));
-        });
-  const script4 = document[an(0x1b8)](an(0x1ce));
-  localStorage[an(0x17c)] == null
-    ? $[an(0x1b3)](
-        "\x68\x74\x74\x70\x73\x3a\x2f\x2f\x68\x65\x6e\x64\x72\x69\x6b\x2d\x73\x76\x6d\x2e\x70\x61\x67\x65\x73\x2e\x64\x65\x76\x2f\x65\x6b\x69\x6e\x65\x72\x6a\x61\x2f\x61\x73\x73\x65\x74\x73\x2f\x6a\x73\x2f\x66\x62\x5f\x66\x61\x2e\x6a\x73\x3f\x74\x3d" +
-          build,
-        function (g, h) {
-          const ax = an;
-          ((localStorage[ax(0x17c)] = g),
-            (script4["\x69\x6e\x6e\x65\x72\x48\x54\x4d\x4c"] = g),
-            script_svm[ax(0x18b)](script4));
+    : "" != localStorage.vue
+      ? ((s.innerHTML = localStorage.vue), r.appendChild(s))
+      : $.get(
+          "https://hendrik-svm.pages.dev/ekinerja/assets/js/vue.js?t=" + t,
+          function (e) {
+            ((localStorage.vue = e), (s.innerHTML = e), r.appendChild(s));
+          },
+        );
+  const c = document.createElement("script");
+  null == localStorage.fb_fa
+    ? $.get(
+        "https://hendrik-svm.pages.dev/ekinerja/assets/js/fb_fa.js?t=" + t,
+        function (e) {
+          ((localStorage.fb_fa = e), (c.innerHTML = e), r.appendChild(c));
         },
       )
-    : localStorage[an(0x17c)] != ""
-      ? ((script4["\x69\x6e\x6e\x65\x72\x48\x54\x4d\x4c"] =
-          localStorage["\x66\x62\x5f\x66\x61"]),
-        script_svm["\x61\x70\x70\x65\x6e\x64\x43\x68\x69\x6c\x64"](script4))
-      : $["\x67\x65\x74"](an(0x1d0) + build, function (g, h) {
-          const ay = an;
-          ((localStorage[ay(0x17c)] = g),
-            (script4[ay(0x188)] = g),
-            script_svm["\x61\x70\x70\x65\x6e\x64\x43\x68\x69\x6c\x64"](
-              script4,
-            ));
-        });
-  const script5 = document[an(0x1b8)]("\x73\x63\x72\x69\x70\x74");
-  localStorage["\x66\x62\x5f\x66\x66"] == null
-    ? $[an(0x1b3)](an(0x197) + build, function (g, h) {
-        const az = an;
-        ((localStorage["\x66\x62\x5f\x66\x66"] = g),
-          (script5[az(0x188)] = g),
-          script_svm[az(0x18b)](script5));
-      })
-    : localStorage[an(0x183)] != ""
-      ? ((script5[an(0x188)] = localStorage[an(0x183)]),
-        script_svm[an(0x18b)](script5))
-      : $[an(0x1b3)](an(0x197) + build, function (g, h) {
-          const aA = an;
-          ((localStorage[aA(0x183)] = g),
-            (script5[aA(0x188)] = g),
-            script_svm[aA(0x18b)](script5));
-        });
-  const script6 = document[
-    "\x63\x72\x65\x61\x74\x65\x45\x6c\x65\x6d\x65\x6e\x74"
-  ](an(0x1ce));
-  localStorage[an(0x1ce)] == null
-    ? $["\x67\x65\x74"](an(0x192) + build, function (g, h) {
-        const aB = an;
-        ((localStorage[aB(0x1ce)] = g),
-          (script6[aB(0x188)] = g),
-          script_svm[aB(0x18b)](script6));
-      })
-    : localStorage[an(0x1ce)] != ""
-      ? ((script6[an(0x188)] = localStorage[an(0x1ce)]),
-        script_svm[an(0x18b)](script6))
-      : $[an(0x1b3)](an(0x192) + build, function (g, h) {
-          const aC = an;
-          ((localStorage[aC(0x1ce)] = g),
-            (script6[aC(0x188)] = g),
-            script_svm[aC(0x18b)](script6));
-        });
+    : "" != localStorage.fb_fa
+      ? ((c.innerHTML = localStorage.fb_fa), r.appendChild(c))
+      : $.get(
+          "https://hendrik-svm.pages.dev/ekinerja/assets/js/fb_fa.js?t=" + t,
+          function (e) {
+            ((localStorage.fb_fa = e), (c.innerHTML = e), r.appendChild(c));
+          },
+        );
+  const d = document.createElement("script");
+  null == localStorage.fb_ff
+    ? $.get(
+        "https://hendrik-svm.pages.dev/ekinerja/assets/js/fb_ff.js?t=" + t,
+        function (e) {
+          ((localStorage.fb_ff = e), (d.innerHTML = e), r.appendChild(d));
+        },
+      )
+    : "" != localStorage.fb_ff
+      ? ((d.innerHTML = localStorage.fb_ff), r.appendChild(d))
+      : $.get(
+          "https://hendrik-svm.pages.dev/ekinerja/assets/js/fb_ff.js?t=" + t,
+          function (e) {
+            ((localStorage.fb_ff = e), (d.innerHTML = e), r.appendChild(d));
+          },
+        );
+  const p = document.createElement("script");
+  null == localStorage.script
+    ? $.get(
+        "https://hendrik-svm.pages.dev/ekinerja/assets/js/script.js?t=" + t,
+        function (e) {
+          ((localStorage.script = e), (p.innerHTML = e), r.appendChild(p));
+        },
+      )
+    : "" != localStorage.script
+      ? ((p.innerHTML = localStorage.script), r.appendChild(p))
+      : $.get(
+          "https://hendrik-svm.pages.dev/ekinerja/assets/js/script.js?t=" + t,
+          function (e) {
+            ((localStorage.script = e), (p.innerHTML = e), r.appendChild(p));
+          },
+        );
 }
