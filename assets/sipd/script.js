@@ -7,8 +7,8 @@
     o = !1,
     r = null,
     s = !1,
-    d = 12e4,
-    l = 1e3,
+    l = 12e4,
+    d = 1e3,
     p = new Set(),
     c = [],
     u = {},
@@ -53,8 +53,8 @@
         r = i + 3e3;
       if (r > a) {
         var s = r - a,
-          l = d - h.pauseTotalMs;
-        (s > l && ((s = l > 0 ? l : 0), (h.budgetExhausted = !0)),
+          d = l - h.pauseTotalMs;
+        (s > d && ((s = d > 0 ? d : 0), (h.budgetExhausted = !0)),
           s > 0 && ((h.pauseTotalMs += s), h.pauseCount++, (g = a + s)));
       }
       for (var p = null, m = c.length - 1; m >= 0; m--)
@@ -104,14 +104,14 @@
   function T() {
     if (b && b.offline) {
       var e = "Koneksi terputus — menunggu koneksi pulih...";
-      return (ae(e), void E(e));
+      return (he(e), void E(e));
     }
     var t = g - Date.now();
     if (!(t <= 0)) {
       var n = m.fromHeader
         ? "Tertahan 429 — menunggu " + Math.ceil(t / 1e3) + "s (Retry-After)"
         : "Tertahan — menunggu " + Math.ceil(t / 1e3) + "s";
-      (ae(n), E(n));
+      (he(n), E(n));
     }
   }
   function I(e, t, n) {
@@ -138,14 +138,14 @@
       (r > 3e4 && (r = 3e4),
         (m = { fromHeader: a > 0, requestedMs: a, waitMs: r }));
       var s = Math.max(g, i),
-        l = i + r;
-      if (l > s) {
-        var p = l - s,
-          x = d - h.pauseTotalMs;
+        d = i + r;
+      if (d > s) {
+        var p = d - s,
+          x = l - h.pauseTotalMs;
         (p > x && ((p = x > 0 ? x : 0), (h.budgetExhausted = !0)),
           p > 0 && ((h.pauseTotalMs += p), h.pauseCount++, (g = s + p)));
       }
-      h.pauseTotalMs >= d && (h.budgetExhausted = !0);
+      h.pauseTotalMs >= l && (h.budgetExhausted = !0);
       for (var b = null, v = c.length - 1; v >= 0; v--)
         if (i - c[v].time <= 1e4) {
           b = c[v];
@@ -183,7 +183,7 @@
       T();
     }
   }
-  function _(e) {
+  function z(e) {
     (c.push({
       sig: e.sig,
       level: e.level,
@@ -193,7 +193,7 @@
     }),
       c.length > 6 && c.shift());
   }
-  function L(e) {
+  function C(e) {
     for (
       var t = document.querySelectorAll(
           ".cursor-pointer.grid.grid-cols-12.items-center",
@@ -202,10 +202,10 @@
       n < t.length;
       n++
     )
-      if (N(t[n]) === e) return t[n];
+      if (X(t[n]) === e) return t[n];
     return null;
   }
-  function z(e) {
+  function _(e) {
     if (!e || !e.children) return !1;
     for (var t = 0; t < e.children.length; t++) {
       var n = e.children[t];
@@ -218,39 +218,39 @@
     }
     return !1;
   }
-  function D(e) {
+  function F(e) {
     var t = e.parentElement;
     if (!t) return !1;
     for (var n = 0; n < t.children.length; n++) {
       var i = t.children[n];
       if (i !== e) {
         if (i.classList && i.classList.contains("css-n-af-anwa-mf2")) return !0;
-        if (z(i)) return !0;
+        if (_(i)) return !0;
       }
     }
     return !1;
   }
-  function A(e) {
-    var t = N(e),
+  function D(e) {
+    var t = X(e),
       n = e.querySelector(".txt-font-12"),
       i = e.querySelector(".text-sm.text-slate-800, .text-sm.text-slate-300"),
       a = n ? n.innerText.trim() : "";
     return {
       sig: t,
-      level: q(e),
+      level: N(e),
       kode: a.replace(/^[^\d]*/, ""),
       uraian: i ? i.innerText.trim() : "",
       attempts: 0,
       reason: "",
     };
   }
-  function M() {
+  function L() {
     var e = [],
       t = {};
     for (var n in u)
       if (u.hasOwnProperty(n)) {
-        var i = L(n);
-        i && D(i)
+        var i = C(n);
+        i && F(i)
           ? (e.push(u[n]), (t[n] = !0))
           : i
             ? delete u[n]
@@ -264,14 +264,14 @@
       o < a.length;
       o++
     )
-      if (D(a[o])) {
-        var r = A(a[o]);
+      if (F(a[o])) {
+        var r = D(a[o]);
         t[r.sig] ||
           ((r.reason = "skeleton"), (u[r.sig] = r), e.push(r), (t[r.sig] = !0));
       }
     return e;
   }
-  function C(e) {
+  function A(e) {
     if (s) e();
     else if (S()) {
       (b && (b.offlineDetected = !0), T());
@@ -280,7 +280,7 @@
         if (s) e();
         else {
           if (!S() || t >= 6e4) return (b && (b.offline = !1), E(""), void e());
-          ((t += l), T(), setTimeout(n, l));
+          ((t += d), T(), setTimeout(n, d));
         }
       })();
     } else {
@@ -290,7 +290,7 @@
           T(),
           void setTimeout(
             function () {
-              C(e);
+              A(e);
             },
             Math.min(n + 20, 1e3),
           )
@@ -298,10 +298,10 @@
       (E(""), e());
     }
   }
-  function O(e) {
+  function R(e) {
     return null == e ? "Rp0" : "Rp" + Math.round(e).toLocaleString("id-ID");
   }
-  function R(e, t) {
+  function M(e, t) {
     var n = String(e || "").trim();
     if (!t || !n) return n;
     if (-1 !== n.indexOf("|")) return n;
@@ -311,7 +311,7 @@
       ? n
       : ((i[0] = a[0]), (i[1] = a[1]), i.join("."));
   }
-  function B(e) {
+  function O(e) {
     var t = String(e);
     function n(e) {
       return ("000000000000000" + e).slice(-15);
@@ -325,7 +325,7 @@
     var o = t.split(".");
     return 8 === o.length ? o.slice(0, 2).map(n).join(".") : i(t) + "!";
   }
-  function K() {
+  function B() {
     return 0 === window.location.pathname.indexOf("/penatausahaan/dashboard");
   }
   function P(e) {
@@ -386,16 +386,16 @@
           ")"
       : e;
   }
-  function F(e) {
+  function K(e) {
     var t = String(e).split(".");
     return 6 === t.length && "5" === t[0];
   }
   function H(e) {
-    if (F(e)) return 5;
+    if (K(e)) return 5;
     var t = String(e).split(".").length;
     return 8 === t ? 0 : t <= 2 ? 1 : 3 === t ? 2 : 5 === t ? 3 : 4;
   }
-  function X() {
+  function q() {
     var e = Date.now();
     localStorage.setItem("lastActivity", e.toString());
     var t = new MouseEvent("mousemove", {
@@ -407,7 +407,7 @@
     });
     document.dispatchEvent(t);
   }
-  function q(e) {
+  function N(e) {
     if (e.querySelector(".dm-tree__root")) return 0;
     var t = e.querySelector(".col-span-5 > [class*='css-no-3jf-3-acge']");
     if (!t) return -1;
@@ -420,12 +420,12 @@
           : parseInt(n[1].replace("-ce", ""), 10) + 1
       : -1;
   }
-  function N(e) {
+  function X(e) {
     var t = e.querySelector(".text-sm.text-slate-800, .text-sm.text-slate-300"),
       n = e.querySelector(".txt-font-12");
     return (
       "L" +
-      q(e) +
+      N(e) +
       "||" +
       (t ? t.innerText.trim() : "NoName") +
       "||" +
@@ -450,17 +450,17 @@
     function i(e) {
       s
         ? n(!1)
-        : C(function () {
-            var i = L(t.sig) || e;
-            n(!D(i));
+        : A(function () {
+            var i = C(t.sig) || e;
+            n(!F(i));
           });
     }
     Date.now() < g
-      ? C(function () {
+      ? A(function () {
           J(e, t, n);
         })
-      : D(e)
-        ? (_(t),
+      : F(e)
+        ? (z(t),
           e.click(),
           console.log("[SIPD] Retry: collapse " + t.kode + " — " + t.uraian),
           setTimeout(function () {
@@ -468,7 +468,7 @@
             else {
               var e = 0;
               !(function a() {
-                var o = L(t.sig);
+                var o = C(t.sig);
                 if (!o)
                   return (
                     console.warn(
@@ -476,12 +476,12 @@
                     ),
                     void n(!1)
                   );
-                if (Date.now() < g) C(a);
+                if (Date.now() < g) A(a);
                 else {
-                  if (!D(o) || e >= 1500)
+                  if (!F(o) || e >= 1500)
                     return (
                       o.click(),
-                      _(t),
+                      z(t),
                       console.log(
                         "[SIPD] Retry: expand " + t.kode + " — " + t.uraian,
                       ),
@@ -494,7 +494,7 @@
               })();
             }
           }, 300))
-        : (_(t),
+        : (z(t),
           e.click(),
           console.log("[SIPD] Retry: expand " + t.kode + " — " + t.uraian),
           setTimeout(function () {
@@ -506,13 +506,13 @@
     else {
       var n = e.attempts + 1,
         i = 0 === e.attempts ? 3e3 : 5e3;
-      (ae("Retry " + (e.kode || e.sig) + " (" + n + "/2)"),
+      (he("Retry " + (e.kode || e.sig) + " (" + n + "/2)"),
         console.log(
           "[SIPD] Retry attempt " + n + "/2 — " + e.kode + " — " + e.uraian,
         ),
-        C(function () {
+        A(function () {
           setTimeout(function () {
-            C(a);
+            A(a);
           }, i);
         }));
     }
@@ -520,7 +520,7 @@
       if (s || (h && h.budgetExhausted)) t();
       else {
         ((e.attempts = n), h && h.retryAttempts++);
-        var i = L(e.sig);
+        var i = C(e.sig);
         if (!i)
           return (
             console.warn("[SIPD] Retry: row tidak ditemukan — " + e.sig),
@@ -573,18 +573,18 @@
             );
           if (Date.now() < g || S()) {
             T();
-            var t = S() ? l : Math.min(g - Date.now() + 20, 1e3);
+            var t = S() ? d : Math.min(g - Date.now() + 20, 1e3);
             setTimeout(e, t);
           } else if ((E(""), f.length > 0)) {
             var i = f.shift();
             if (!s && (!h || !h.budgetExhausted) && i.attempts < 2) {
-              var o = L(i.sig);
-              if (o && D(o))
+              var o = C(i.sig);
+              if (o && F(o))
                 return void (function (e, t) {
                   var n = e.attempts + 1;
                   ((e.attempts = n),
                     h && h.retryAttempts++,
-                    ae("Retry inline " + (e.kode || e.sig) + " (" + n + "/2)"),
+                    he("Retry inline " + (e.kode || e.sig) + " (" + n + "/2)"),
                     console.log(
                       "[SIPD] Retry inline " +
                         n +
@@ -593,14 +593,14 @@
                         " — " +
                         e.uraian,
                     ),
-                    C(function () {
+                    A(function () {
                       var i = 1 === n ? 3e3 : 5e3,
                         a = Date.now() - (e.failedAt || 0),
                         o = Math.max(0, i - a);
                       setTimeout(function () {
                         if (s || (h && h.budgetExhausted)) t();
                         else {
-                          var n = L(e.sig);
+                          var n = C(e.sig);
                           if (!n)
                             return (
                               console.warn(
@@ -633,32 +633,32 @@
               var r = document.querySelectorAll(
                   ".cursor-pointer.grid.grid-cols-12.items-center",
                 ),
-                d = null,
+                l = null,
                 c = "",
                 m = 0;
               m < r.length;
               m++
             ) {
-              var x = N(r[m]);
+              var x = X(r[m]);
               if (!p.has(x)) {
                 if (!U(r[m])) {
-                  ((d = r[m]), (c = x));
+                  ((l = r[m]), (c = x));
                   break;
                 }
                 p.add(x);
               }
             }
-            if (d) {
-              var b = d.querySelector(".txt-font-12"),
+            if (l) {
+              var b = l.querySelector(".txt-font-12"),
                 v = (b ? b.innerText.trim() : "").replace(/^[^\d]*/, ""),
-                y = F(v),
-                w = d.querySelector(
+                y = K(v),
+                w = l.querySelector(
                   ".text-sm.text-slate-800, .text-sm.text-slate-300",
                 );
               (y ||
-                _({
+                z({
                   sig: c,
-                  level: q(d),
+                  level: N(l),
                   kode: v,
                   uraian: w ? w.innerText.trim() : "",
                 }),
@@ -670,8 +670,8 @@
                       h.clicksSince429++,
                       h.clicksSince429 >= 5 && (h.consecutive429 = 0))),
                 p.add(c),
-                d.scrollIntoView({ behavior: "instant", block: "center" }),
-                d.click(),
+                l.scrollIntoView({ behavior: "instant", block: "center" }),
+                l.click(),
                 y
                   ? setTimeout(function () {
                       s ? n() : setTimeout(e, 10);
@@ -690,19 +690,19 @@
                     o < t.length;
                     o++
                   )
-                    if (!p.has(N(t[o]))) {
+                    if (!p.has(X(t[o]))) {
                       i = !0;
                       break;
                     }
                   if (i) setTimeout(e, a);
-                  else if (S() || Date.now() < g) setTimeout(e, S() ? l : 500);
+                  else if (S() || Date.now() < g) setTimeout(e, S() ? d : 500);
                   else {
-                    ae("Final check...");
+                    he("Final check...");
                     var r = 0;
-                    function d() {
+                    function l() {
                       if (s) n();
                       else if (S() || Date.now() < g)
-                        setTimeout(e, S() ? l : 500);
+                        setTimeout(e, S() ? d : 500);
                       else {
                         for (
                           var t = document.querySelectorAll(
@@ -712,11 +712,11 @@
                           i < t.length;
                           i++
                         )
-                          if (!p.has(N(t[i]))) return void setTimeout(e, a);
-                        ++r < 5 ? setTimeout(d, 300) : n();
+                          if (!p.has(X(t[i]))) return void setTimeout(e, a);
+                        ++r < 5 ? setTimeout(l, 300) : n();
                       }
                     }
-                    setTimeout(d, 0);
+                    setTimeout(l, 0);
                   }
                 }
               }, 10);
@@ -728,7 +728,7 @@
         ? t()
         : setTimeout(function () {
             if (!s) {
-              for (var n = M(), i = [], a = 0; a < n.length; a++)
+              for (var n = L(), i = [], a = 0; a < n.length; a++)
                 n[a].attempts < 2 && i.push(n[a]);
               return (
                 console.log(
@@ -755,7 +755,7 @@
                     : void (0 === i.length || e >= 3
                         ? t()
                         : (h && (h.rounds = e + 1),
-                          ae(
+                          he(
                             "Retry round " +
                               (e + 1) +
                               " (" +
@@ -771,7 +771,7 @@
           }, 2e3);
     });
   }
-  function V(e, t, n, i) {
+  function W(e, t, n, i) {
     var a = e[t];
     a
       ? (
@@ -797,7 +797,7 @@
           ))
       : (e[t] = n);
   }
-  function W(e, t) {
+  function V(e, t) {
     var n = Date.now(),
       i = t || 15e3;
     !(function t() {
@@ -815,14 +815,14 @@
       }, 500);
     })();
   }
-  function Q(d) {
+  function Q(l) {
     if (o) ee("Info", "Sedang memproses, tunggu selesai.", "OK");
-    else if (K())
+    else if (B())
       if (!1 !== navigator.onLine) {
-        var l,
+        var d,
           E =
-            ((l = document.querySelector("input.flatpickr-input")) &&
-              l.value) ||
+            ((d = document.querySelector("input.flatpickr-input")) &&
+              d.value) ||
             null;
         if (E) {
           if (
@@ -900,8 +900,8 @@
               } else if ("B" === e) {
                 var s = localStorage.getItem(n);
                 if (s) {
-                  var d = P(s);
-                  if (d && d >= a)
+                  var l = P(s);
+                  if (l && l >= a)
                     return (
                       ee(
                         "Validasi Tanggal",
@@ -917,9 +917,9 @@
                 }
               }
               return !0;
-            })(d, E)
+            })(l, E)
           ) {
-            var S = "A" === d ? "Awal" : "Akhir";
+            var S = "A" === l ? "Awal" : "Akhir";
             te(
               "Yakin ingin ambil data Tanggal " + S + " " + j(E) + "?",
               function () {
@@ -937,7 +937,7 @@
                           console.log(
                             "UI dipaksa refresh dengan simulasi navigasi bolak-balik.",
                           ),
-                          W(e));
+                          V(e));
                       }, 800));
                   else {
                     var i = document.querySelector(".dm-seg__btn.is-on");
@@ -945,12 +945,12 @@
                       console.log(
                         "UI dipaksa refresh dengan klik ulang tab aktif.",
                       ),
-                      W(e));
+                      V(e));
                   }
                 })(function () {
                   ((o = !0),
                     (s = !1),
-                    (r = d),
+                    (r = l),
                     (p = new Set()),
                     (c = []),
                     (u = {}),
@@ -982,7 +982,7 @@
                       samples: [],
                       offlineDetected: !1,
                     }),
-                    ae("Scan " + S + "..."),
+                    he("Scan " + S + "..."),
                     (function (e) {
                       var t = document.getElementById("sipd-loading-modal");
                       if (
@@ -1151,7 +1151,7 @@
                       })),
                     G(0, function () {
                       if (s)
-                        return (y(), (o = !1), ne(), void ae("Dibatalkan"));
+                        return (y(), (o = !1), ne(), void he("Dibatalkan"));
                       y();
                       var r = (function () {
                         var e = {},
@@ -1175,12 +1175,12 @@
                             }
                             if (e) return e;
                             for (
-                              var d = document.querySelectorAll(".txt-font-12"),
-                                l = 0;
-                              l < d.length;
-                              l++
+                              var l = document.querySelectorAll(".txt-font-12"),
+                                d = 0;
+                              d < l.length;
+                              d++
                             ) {
-                              var p = (d[l].innerText || "")
+                              var p = (l[d].innerText || "")
                                 .replace(/^[^\d]*/, "")
                                 .trim()
                                 .split(".");
@@ -1194,31 +1194,31 @@
                             var r = a[o];
                             if (void 0 !== r.id_akun) {
                               var s = t[r.id_sub_giat] || "",
-                                d = String(r.kode_akun || "").trim();
-                              if (!d) continue;
-                              var l = s ? s + "|" + d : d;
-                              V(
+                                l = String(r.kode_akun || "").trim();
+                              if (!l) continue;
+                              var d = s ? s + "|" + l : l;
+                              W(
                                 e,
-                                l,
+                                d,
                                 {
-                                  kode: l,
-                                  displayKode: d,
-                                  rawKode: d,
+                                  kode: d,
+                                  displayKode: l,
+                                  rawKode: l,
                                   id: r.id_akun,
                                   uraian: r.nama_akun || "",
                                   anggaran: r.anggaran || 0,
                                   realisasi: r.realisasi_rill || 0,
                                 },
-                                d,
+                                l,
                               );
                             } else if (
                               void 0 !== r.id_sub_giat &&
                               r.kode_sub_giat
                             ) {
                               var p = String(r.kode_sub_giat).trim(),
-                                c = R(p, n);
+                                c = M(p, n);
                               ((t[r.id_sub_giat] = c),
-                                V(
+                                W(
                                   e,
                                   c,
                                   {
@@ -1234,8 +1234,8 @@
                                 ));
                             } else if (void 0 !== r.id_giat && r.kode_giat) {
                               var u = String(r.kode_giat).trim(),
-                                g = R(u, n);
-                              V(
+                                g = M(u, n);
+                              W(
                                 e,
                                 g,
                                 {
@@ -1254,8 +1254,8 @@
                               r.kode_program
                             ) {
                               var f = String(r.kode_program).trim(),
-                                m = R(f, n);
-                              V(
+                                m = M(f, n);
+                              W(
                                 e,
                                 m,
                                 {
@@ -1274,8 +1274,8 @@
                               r.kode_bidang_urusan
                             ) {
                               var h = String(r.kode_bidang_urusan).trim(),
-                                b = R(h, n);
-                              V(
+                                b = M(h, n);
+                              W(
                                 e,
                                 b,
                                 {
@@ -1310,23 +1310,23 @@
                                 S = r.anggaran || 0,
                                 T = r.realisasi_rill || 0,
                                 I = void 0 === r.id_skpd,
-                                _ = I && void 0 !== r.kode_sub_skpd,
-                                L = e[w];
-                              if (L) {
-                                _
-                                  ? ((L.anggaran = S),
-                                    (L.realisasi = T),
-                                    !L.unitNama && E && (L.unitNama = E))
+                                z = I && void 0 !== r.kode_sub_skpd,
+                                C = e[w];
+                              if (C) {
+                                z
+                                  ? ((C.anggaran = S),
+                                    (C.realisasi = T),
+                                    !C.unitNama && E && (C.unitNama = E))
                                   : I
-                                    ? ((L.unitAnggaran = S),
-                                      (L.unitRealisasi = T),
-                                      !L.unitNama && E && (L.unitNama = E))
-                                    : (!L.anggaran && S && (L.anggaran = S),
-                                      !L.realisasi && T && (L.realisasi = T),
-                                      E && (L.uraian = E));
+                                    ? ((C.unitAnggaran = S),
+                                      (C.unitRealisasi = T),
+                                      !C.unitNama && E && (C.unitNama = E))
+                                    : (!C.anggaran && S && (C.anggaran = S),
+                                      !C.realisasi && T && (C.realisasi = T),
+                                      E && (C.uraian = E));
                                 continue;
                               }
-                              V(
+                              W(
                                 e,
                                 w,
                                 {
@@ -1346,13 +1346,13 @@
                       })();
                       !(function (a, o, r) {
                         var s = "A" === a ? e : t,
-                          d = "A" === a ? n : i;
+                          l = "A" === a ? n : i;
                         (localStorage.setItem(s, JSON.stringify(o)),
-                          localStorage.setItem(d, r));
-                      })(d, r, E);
-                      var l = (function (e) {
+                          localStorage.setItem(l, r));
+                      })(l, r, E);
+                      var d = (function (e) {
                         for (
-                          var t = M(), n = [], i = 0;
+                          var t = L(), n = [], i = 0;
                           i < t.length && n.length < 5;
                           i++
                         )
@@ -1386,7 +1386,7 @@
                           }),
                         };
                       })(Object.keys(r).length);
-                      (console.log("[SIPD] Scan selesai", l),
+                      (console.log("[SIPD] Scan selesai", d),
                         (o = !1),
                         ne(),
                         (function (e, t, n) {
@@ -1396,8 +1396,8 @@
                             o,
                             r,
                             s,
-                            d,
                             l,
+                            d,
                             p = "A" === e ? "Awal" : "Akhir",
                             c = (n && n.dataCount) || 0,
                             u = !(
@@ -1498,9 +1498,9 @@
                                 " " +
                                 j(t) +
                                 "</p>"),
-                              (d =
-                                '<p style="margin:0 0 12px;font-size:14px;color:#ef4444;font-weight:600;">Tidak ada data yang tersimpan.</p>'),
                               (l =
+                                '<p style="margin:0 0 12px;font-size:14px;color:#ef4444;font-weight:600;">Tidak ada data yang tersimpan.</p>'),
+                              (d =
                                 '<p style="margin:0;font-size:13px;color:#dc2626;">Disarankan scan ulang setelah koneksi stabil.</p>'))
                             : u
                               ? ((a = "&#x26A0;&#xFE0F;"),
@@ -1512,11 +1512,11 @@
                                   " " +
                                   j(t) +
                                   "</p>"),
-                                (d =
+                                (l =
                                   '<p style="margin:0 0 12px;font-size:14px;color:#111827;">Item data tersimpan: ' +
                                   c +
                                   "</p>"),
-                                (l =
+                                (d =
                                   '<p style="margin:0 0 12px;font-size:13px;color:#b45309;">Catatan: ada node yang gagal diambil — data mungkin tidak lengkap.</p><p style="margin:0;font-size:13px;color:#b45309;">Disarankan scan ulang.</p>'))
                               : ((a = "&#x2705;"),
                                 (o = "Sukses ambil data"),
@@ -1527,11 +1527,11 @@
                                   " " +
                                   j(t) +
                                   "</p>"),
-                                (d =
+                                (l =
                                   '<p style="margin:0;font-size:14px;color:#111827;">Item data tersimpan: ' +
                                   c +
                                   "</p>"),
-                                (l = ""));
+                                (d = ""));
                           var m = document.createElement("div");
                           ((m.id = "sipd-modal-s"),
                             (m.style.cssText =
@@ -1545,8 +1545,8 @@
                               o +
                               "</h3>" +
                               s +
-                              d +
                               l +
+                              d +
                               '<button id="sipd-close-s-btn" style="padding:8px 24px;background:#3b82f6;color:white;border:none;border-radius:6px;font-weight:600;cursor:pointer;font-size:13px;">OK</button></div></div>'),
                             document.body.appendChild(m),
                             document
@@ -1557,18 +1557,18 @@
                             m.addEventListener("click", function (e) {
                               e.target === m && m.remove();
                             }));
-                        })(d, E, l),
-                        oe(),
-                        re(),
-                        ae(
+                        })(l, E, d),
+                        xe(),
+                        be(),
+                        he(
                           S +
                             " selesai" +
-                            (l.remainingFailed > 0
-                              ? " (" + l.remainingFailed + " node gagal)"
+                            (d.remainingFailed > 0
+                              ? " (" + d.remainingFailed + " node gagal)"
                               : "") +
-                            (l.budgetExhausted ? " — jeda 429 habis" : "") +
-                            (l.networkErrors > 0
-                              ? " — " + l.networkErrors + " network error"
+                            (d.budgetExhausted ? " — jeda 429 habis" : "") +
+                            (d.networkErrors > 0
+                              ? " — " + d.networkErrors + " network error"
                               : ""),
                         ));
                     }));
@@ -1591,11 +1591,11 @@
       r = localStorage.getItem(n) || "Awal",
       s = localStorage.getItem(i) || "Akhir";
     if (a && o) {
-      var d = [],
-        l = {};
-      for (var p in a) a.hasOwnProperty(p) && (l[p] = !0);
-      for (var p in o) o.hasOwnProperty(p) && (l[p] = !0);
-      for (var c in l) {
+      var l = [],
+        d = {};
+      for (var p in a) a.hasOwnProperty(p) && (d[p] = !0);
+      for (var p in o) o.hasOwnProperty(p) && (d[p] = !0);
+      for (var c in d) {
         var u = o[c] || {
             kode: c,
             uraian: a[c] ? a[c].uraian : "",
@@ -1610,7 +1610,7 @@
           b = m - f,
           v = 0 === h ? 0 : (b / h) * 100,
           y = 0 === h ? 0 : (m / h) * 100;
-        d.push({
+        l.push({
           kode: c,
           displayKode: u.displayKode || c.split("|").pop() || c,
           uraian: x,
@@ -1620,10 +1620,10 @@
           selisih: b,
           persenTambahan: parseFloat(v.toFixed(2)),
           persenTotal: parseFloat(y.toFixed(2)),
-          sortKey: B(c),
+          sortKey: O(c),
         });
       }
-      (d.sort(function (e, t) {
+      (l.sort(function (e, t) {
         return e.sortKey < t.sortKey ? -1 : e.sortKey > t.sortKey ? 1 : 0;
       }),
         (function (e, t, n) {
@@ -1643,11 +1643,11 @@
               document.head.appendChild(o));
           }
           for (var r = "", s = 0; s < e.length; s++) {
-            var d = e[s],
-              l = d.displayKode || d.kode,
-              p = F(l),
-              c = Math.round(d.selisih),
-              u = H(l),
+            var l = e[s],
+              d = l.displayKode || l.kode,
+              p = K(d),
+              c = Math.round(l.selisih),
+              u = H(d),
               g = 20 * u,
               f = 16 * u,
               m =
@@ -1673,7 +1673,7 @@
             ((b += p && c > 0 ? "font-weight:700;" : "font-weight:600;"),
               (b += p
                 ? "color:#2563eb;cursor:pointer;text-decoration:underline;text-decoration-style:dotted;"
-                : "color:" + (d.selisih >= 0 ? "#059669" : "#dc2626") + ";"));
+                : "color:" + (l.selisih >= 0 ? "#059669" : "#dc2626") + ";"));
             var v = p ? ' data-selisih="' + c + '"' : "";
             r +=
               '<tr style="' +
@@ -1683,29 +1683,29 @@
               '"><td style="' +
               h +
               '">' +
-              l +
+              d +
               '</td><td style="' +
               x +
               '">' +
-              d.uraian +
+              l.uraian +
               '</td><td style="padding:6px 8px;border-bottom:1px solid #e5e7eb;font-size:12px;text-align:right;white-space:nowrap;">' +
-              O(d.anggaran) +
+              R(l.anggaran) +
               '</td><td style="padding:6px 8px;border-bottom:1px solid #e5e7eb;font-size:12px;text-align:right;white-space:nowrap;">' +
-              O(d.realTgl1) +
+              R(l.realTgl1) +
               '</td><td style="padding:6px 8px;border-bottom:1px solid #e5e7eb;font-size:12px;text-align:right;white-space:nowrap;">' +
-              O(d.realTgl2) +
+              R(l.realTgl2) +
               "</td><td" +
               v +
               ' style="' +
               b +
               'white-space:nowrap;">' +
-              O(d.selisih) +
+              R(l.selisih) +
               '</td><td style="padding:6px 8px;border-bottom:1px solid #e5e7eb;font-size:12px;text-align:right;font-weight:600;white-space:nowrap;color:' +
-              (d.persenTambahan >= 0 ? "#059669" : "#dc2626") +
+              (l.persenTambahan >= 0 ? "#059669" : "#dc2626") +
               ';">' +
-              d.persenTambahan.toFixed(2) +
+              l.persenTambahan.toFixed(2) +
               '%</td><td style="padding:6px 8px;border-bottom:1px solid #e5e7eb;font-size:12px;text-align:right;white-space:nowrap;">' +
-              d.persenTotal.toFixed(2) +
+              l.persenTotal.toFixed(2) +
               "%</td></tr>";
           }
           if (
@@ -1733,63 +1733,372 @@
               .getElementById("sipd-export-btn")
               .addEventListener("click", function () {
                 !(function (e, t, n) {
-                  for (var i = [], a = 0; a < e.length; a++) {
-                    var o = e[a],
-                      r = {};
-                    ((r.Kode = o.displayKode || o.kode),
-                      (r.Uraian = o.uraian),
-                      (r.Anggaran = o.anggaran),
-                      (r["Realisasi " + t] = o.realTgl1),
-                      (r["Realisasi " + n] = o.realTgl2),
-                      (r.Selisih = o.selisih),
-                      (r["% Tambahan"] = o.persenTambahan),
-                      (r["% Total"] = o.persenTotal),
-                      i.push(r));
-                  }
-                  var s = XLSX.utils.json_to_sheet(i);
-                  s["!cols"] = [
-                    { wch: 28 },
-                    { wch: 90 },
-                    { wch: 22 },
-                    { wch: 22 },
-                    { wch: 22 },
-                    { wch: 22 },
-                    { wch: 25 },
-                    { wch: 22 },
-                  ];
-                  var d = XLSX.utils.book_new();
-                  XLSX.utils.book_append_sheet(d, s, "Perbandingan");
-                  var l = function (e) {
-                      var t = P(e);
-                      if (!t) return e;
-                      return (
-                        t.getDate() +
-                        " " +
-                        [
-                          "Januari",
-                          "Februari",
-                          "Maret",
-                          "April",
-                          "Mei",
-                          "Juni",
-                          "Juli",
-                          "Agustus",
-                          "September",
-                          "Oktober",
-                          "November",
-                          "Desember",
-                        ][t.getMonth()] +
-                        " " +
-                        t.getFullYear()
-                      );
-                    },
-                    p =
-                      "Realisasi Keuangan SIPD " +
-                      l(t) +
-                      " - " +
-                      l(n) +
-                      ".xlsx";
-                  XLSX.writeFile(d, p);
+                  var i = document.getElementById("sipd-export-btn"),
+                    a = i ? i.textContent : "";
+                  i &&
+                    ((i.disabled = !0),
+                    (i.textContent = "Menyiapkan…"),
+                    (i.style.opacity = "0.7"),
+                    (i.style.cursor = "wait"));
+                  var o = function () {
+                    i &&
+                      ((i.disabled = !1),
+                      (i.textContent = a || "Export Excel"),
+                      (i.style.opacity = "1"),
+                      (i.style.cursor = "pointer"));
+                  };
+                  (function () {
+                    if (window.ExcelJS) return Promise.resolve(window.ExcelJS);
+                    if (oe) return oe;
+                    var e = function (t) {
+                      var n = ae[t];
+                      return n
+                        ? (function (e) {
+                            var t =
+                                "undefined" != typeof AbortController
+                                  ? new AbortController()
+                                  : null,
+                              n = setTimeout(function () {
+                                t && t.abort();
+                              }, 25e3);
+                            return fetch(e, t ? { signal: t.signal } : {})
+                              .then(function (e) {
+                                if (!e.ok) throw new Error("HTTP " + e.status);
+                                return e.text();
+                              })
+                              .then(
+                                function (e) {
+                                  return (clearTimeout(n), e);
+                                },
+                                function (e) {
+                                  throw (clearTimeout(n), e);
+                                },
+                              );
+                          })(n)
+                            .then(function (e) {
+                              var t = document.createElement("script");
+                              if (
+                                ((t.textContent = e),
+                                document.head.appendChild(t),
+                                !window.ExcelJS)
+                              )
+                                throw new Error(
+                                  "global ExcelJS tidak tersedia",
+                                );
+                              return window.ExcelJS;
+                            })
+                            .catch(function (i) {
+                              return (
+                                console.warn(
+                                  "[Tools SIPD] Gagal memuat ExcelJS dari " +
+                                    n +
+                                    ":",
+                                  i && i.message ? i.message : i,
+                                ),
+                                e(t + 1)
+                              );
+                            })
+                        : Promise.reject(
+                            new Error("Semua CDN ExcelJS gagal dimuat"),
+                          );
+                    };
+                    return (oe = e(0).catch(function (e) {
+                      throw ((oe = null), e);
+                    }));
+                  })()
+                    .then(function (i) {
+                      var a = (function (e, t, n, i) {
+                        var a = new e.Workbook();
+                        ((a.creator = "Tools SIPD"), (a.created = new Date()));
+                        var o = a.addWorksheet("Perbandingan", {
+                          views: [{ state: "frozen", xSplit: 0, ySplit: 4 }],
+                        });
+                        o.columns = [
+                          { width: 22 },
+                          { width: 80 },
+                          { width: 20 },
+                          { width: 20 },
+                          { width: 20 },
+                          { width: 20 },
+                          { width: 14 },
+                          { width: 12 },
+                        ];
+                        var r = { style: "thin", color: { argb: se } },
+                          s = { style: "medium", color: { argb: "FFD1D5DB" } };
+                        o.mergeCells(1, 1, 1, 8);
+                        var l = o.getCell(1, 1);
+                        ((l.value =
+                          "Hasil Perbandingan Realisasi Keuangan SIPD"),
+                          (l.font = {
+                            bold: !0,
+                            size: 14,
+                            color: { argb: "FF0F172A" },
+                          }),
+                          (l.alignment = {
+                            horizontal: "left",
+                            vertical: "middle",
+                          }),
+                          (o.getRow(1).height = 24),
+                          o.mergeCells(2, 1, 2, 8));
+                        var d = o.getCell(2, 1);
+                        ((d.value =
+                          n + " -> " + i + "  |  " + t.length + " item"),
+                          (d.font = {
+                            size: 10.5,
+                            color: { argb: "FF6B7280" },
+                          }),
+                          (d.alignment = {
+                            horizontal: "left",
+                            vertical: "middle",
+                          }),
+                          (o.getRow(2).height = 18),
+                          o.mergeCells(3, 1, 4, 1),
+                          o.mergeCells(3, 2, 4, 2),
+                          o.mergeCells(3, 3, 4, 3),
+                          o.mergeCells(3, 4, 3, 5),
+                          o.mergeCells(3, 6, 4, 6),
+                          o.mergeCells(3, 7, 4, 7),
+                          o.mergeCells(3, 8, 4, 8),
+                          (o.getCell(3, 1).value = "Kode"),
+                          (o.getCell(3, 2).value = "Uraian"),
+                          (o.getCell(3, 3).value = "Anggaran"),
+                          (o.getCell(3, 4).value = "Realisasi"),
+                          (o.getCell(4, 4).value = j(n)),
+                          (o.getCell(4, 5).value = j(i)),
+                          (o.getCell(3, 6).value = "Selisih"),
+                          (o.getCell(3, 7).value = "% Tambah"),
+                          (o.getCell(3, 8).value = "% Total"));
+                        for (var p = 3; p <= 4; p++)
+                          for (var c = o.getRow(p), u = 1; u <= 8; u++) {
+                            var g = c.getCell(u);
+                            ((g.fill = {
+                              type: "pattern",
+                              pattern: "solid",
+                              fgColor: { argb: le },
+                            }),
+                              (g.font = {
+                                bold: !0,
+                                size: 11,
+                                color: { argb: de },
+                              }),
+                              (g.alignment = {
+                                horizontal: "center",
+                                vertical: "middle",
+                                wrapText: !0,
+                              }),
+                              (g.border = {
+                                top: r,
+                                left: r,
+                                right: r,
+                                bottom: 4 === p ? s : r,
+                              }));
+                          }
+                        ((o.getCell(4, 4).font = {
+                          size: 10,
+                          color: { argb: de },
+                        }),
+                          (o.getCell(4, 5).font = {
+                            size: 10,
+                            color: { argb: de },
+                          }),
+                          (o.getRow(3).height = 20),
+                          (o.getRow(4).height = 26));
+                        for (var f = 0; f < t.length; f++) {
+                          var m = t[f],
+                            h = m.displayKode || m.kode,
+                            x = Math.min(H(h), 5),
+                            b = K(h),
+                            v = 5 + f,
+                            y = o.getRow(v),
+                            w = {
+                              type: "pattern",
+                              pattern: "solid",
+                              fgColor: { argb: re[x] },
+                            },
+                            k = Math.round(m.selisih || 0),
+                            E = y.getCell(1);
+                          ((E.value = h),
+                            (E.font = b
+                              ? {
+                                  bold: !0,
+                                  size: 10,
+                                  color: { argb: "FF111827" },
+                                }
+                              : { size: 10, color: { argb: "FF111827" } }),
+                            (E.alignment = {
+                              horizontal: "left",
+                              vertical: "middle",
+                              indent: x,
+                            }));
+                          var S = y.getCell(2);
+                          ((S.value = m.uraian),
+                            (S.font = {
+                              size: 10.5,
+                              color: { argb: "FF111827" },
+                            }),
+                            (S.alignment = {
+                              horizontal: "left",
+                              vertical: "middle",
+                              indent: x,
+                            }));
+                          var T = y.getCell(3);
+                          ((T.value = m.anggaran || 0),
+                            (T.numFmt = ge),
+                            (T.font = {
+                              size: 10.5,
+                              color: { argb: "FF111827" },
+                            }),
+                            (T.alignment = {
+                              horizontal: "right",
+                              vertical: "middle",
+                            }));
+                          var I = y.getCell(4);
+                          ((I.value = m.realTgl1 || 0),
+                            (I.numFmt = ge),
+                            (I.font = {
+                              size: 10.5,
+                              color: { argb: "FF111827" },
+                            }),
+                            (I.alignment = {
+                              horizontal: "right",
+                              vertical: "middle",
+                            }));
+                          var z = y.getCell(5);
+                          ((z.value = m.realTgl2 || 0),
+                            (z.numFmt = ge),
+                            (z.font = {
+                              size: 10.5,
+                              color: { argb: "FF111827" },
+                            }),
+                            (z.alignment = {
+                              horizontal: "right",
+                              vertical: "middle",
+                            }));
+                          var C = y.getCell(6);
+                          ((C.value = k),
+                            (C.numFmt = ge),
+                            (C.font = {
+                              bold: !0,
+                              size: 10.5,
+                              color: { argb: b ? ue : k >= 0 ? pe : ce },
+                            }),
+                            (C.alignment = {
+                              horizontal: "right",
+                              vertical: "middle",
+                            }));
+                          var _ = y.getCell(7);
+                          ((_.value = m.persenTambahan || 0),
+                            (_.numFmt = fe),
+                            (_.font = {
+                              bold: !0,
+                              size: 10.5,
+                              color: {
+                                argb: (m.persenTambahan || 0) >= 0 ? pe : ce,
+                              },
+                            }),
+                            (_.alignment = {
+                              horizontal: "right",
+                              vertical: "middle",
+                            }));
+                          var F = y.getCell(8);
+                          ((F.value = m.persenTotal || 0),
+                            (F.numFmt = me),
+                            (F.font = {
+                              size: 10.5,
+                              color: { argb: "FF111827" },
+                            }),
+                            (F.alignment = {
+                              horizontal: "right",
+                              vertical: "middle",
+                            }));
+                          for (var D = 1; D <= 8; D++)
+                            ((y.getCell(D).fill = w),
+                              (y.getCell(D).border = { bottom: r }));
+                        }
+                        return (
+                          (o.pageSetup = {
+                            orientation: "landscape",
+                            fitToPage: !0,
+                            fitToWidth: 1,
+                            fitToHeight: 0,
+                            printTitlesRow: "3:4",
+                            margins: {
+                              left: 0.4,
+                              right: 0.4,
+                              top: 0.5,
+                              bottom: 0.5,
+                              header: 0.3,
+                              footer: 0.3,
+                            },
+                          }),
+                          (o.headerFooter = {
+                            oddFooter:
+                              '&L&"Calibri"&9Tools SIPD&R&"Calibri"&9Halaman &P dari &N',
+                          }),
+                          a
+                        );
+                      })(i, e, t, n);
+                      return a.xlsx.writeBuffer().then(function (e) {
+                        var i, a, o, r;
+                        ((i = new Blob([e], {
+                          type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        })),
+                          (a = (function (e, t) {
+                            var n = function (e) {
+                              var t = P(e);
+                              if (!t) return e;
+                              return (
+                                t.getDate() +
+                                " " +
+                                [
+                                  "Januari",
+                                  "Februari",
+                                  "Maret",
+                                  "April",
+                                  "Mei",
+                                  "Juni",
+                                  "Juli",
+                                  "Agustus",
+                                  "September",
+                                  "Oktober",
+                                  "November",
+                                  "Desember",
+                                ][t.getMonth()] +
+                                " " +
+                                t.getFullYear()
+                              );
+                            };
+                            return (
+                              "Realisasi Keuangan SIPD " +
+                              n(e) +
+                              " - " +
+                              n(t) +
+                              ".xlsx"
+                            );
+                          })(t, n)),
+                          (o = URL.createObjectURL(i)),
+                          ((r = document.createElement("a")).href = o),
+                          (r.download = a),
+                          (r.style.display = "none"),
+                          document.body.appendChild(r),
+                          r.click(),
+                          setTimeout(function () {
+                            (r.parentNode && r.parentNode.removeChild(r),
+                              URL.revokeObjectURL(o));
+                          }, 1500));
+                      });
+                    })
+                    .then(o)
+                    .catch(function (e) {
+                      (o(),
+                        ee(
+                          "Error",
+                          "Gagal membuat file Excel: " +
+                            (e && e.message ? e.message : String(e)) +
+                            ". Pastikan koneksi internet aktif, lalu coba lagi.",
+                          "OK",
+                        ));
+                    });
                 })(e, t, n);
               }),
             a.addEventListener("click", function (e) {
@@ -1844,7 +2153,7 @@
                 "#sipd-copy-tt{animation:sipd-fade-in 0.15s ease-out}@keyframes sipd-fade-in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}"),
               document.head.appendChild(y));
           }
-        })(d, r, s));
+        })(l, r, s));
     } else
       ee("Error", "Ambil data Tanggal Awal dan Akhir terlebih dahulu.", "OK");
   }
@@ -1911,8 +2220,8 @@
           localStorage.removeItem(t),
           localStorage.removeItem(n),
           localStorage.removeItem(i),
-          oe(),
-          re(),
+          xe(),
+          be(),
           (function () {
             var e = document.getElementById("sipd-modal-s");
             e && e.remove();
@@ -1935,18 +2244,41 @@
       },
     );
   }
-  function ae(e) {
+  var ae = [
+      "https://cdn.jsdelivr.net/npm/exceljs@4.4.0/dist/exceljs.min.js",
+      "https://unpkg.com/exceljs@4.4.0/dist/exceljs.min.js",
+      "https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.4.0/exceljs.min.js",
+    ],
+    oe = null,
+    re = [
+      "FFF8FAFC",
+      "FFFEF3C7",
+      "FFFED7AA",
+      "FFBBF7D0",
+      "FFE9D5FF",
+      "FFBAE6FD",
+    ],
+    se = "FFE5E7EB",
+    le = "FFF3F4F6",
+    de = "FF374151",
+    pe = "FF059669",
+    ce = "FFDC2626",
+    ue = "FF2563EB",
+    ge = '"Rp"#,##0;[Red]-"Rp"#,##0',
+    fe = '+0.00"%";[Red]-0.00"%"',
+    me = '0.00"%"';
+  function he(e) {
     var t = document.getElementById("sipd-status");
     t && (t.textContent = e);
   }
-  function oe() {
+  function xe() {
     var e = localStorage.getItem(n) || "-",
       t = localStorage.getItem(i) || "-",
       a = document.getElementById("sipd-lbl1"),
       o = document.getElementById("sipd-lbl2");
     (a && (a.textContent = e), o && (o.textContent = t));
   }
-  function re() {
+  function be() {
     var n = localStorage.getItem(e),
       i = localStorage.getItem(t),
       a = n && i,
@@ -1964,9 +2296,9 @@
       (s.style.cursor = o ? "pointer" : "not-allowed"),
       (s.style.background = "#ef4444"));
   }
-  var se = "";
-  function de() {
-    K()
+  var ve = "";
+  function ye() {
+    B()
       ? ((function () {
           if (!document.getElementById("sipd-tog")) {
             var e = document.createElement("button");
@@ -1997,8 +2329,8 @@
               o = e ? "#1e293b" : "#f1f5f9",
               r = e ? "#334155" : "#e2e8f0",
               s = e ? "#94a3b8" : "#64748b",
-              d = e ? "#f8fafc" : "#0f172a",
-              l = e ? "#e2e8f0" : "#334155",
+              l = e ? "#f8fafc" : "#0f172a",
+              d = e ? "#e2e8f0" : "#334155",
               p = e ? "#1e3a5f" : "#eff6ff",
               c = e ? "#60a5fa" : "#2563eb",
               u = e ? "#2e1065" : "#eef2ff",
@@ -2026,7 +2358,7 @@
                 ";width:22px;height:22px;display:flex;align-items:center;justify-content:center;border-radius:5px;box-shadow:" +
                 b +
                 ';">&#x26A1;</span><div style="display:flex;flex-direction:column;line-height:1.2;"><b style="font-size:12px;color:' +
-                d +
+                l +
                 ';font-weight:800;letter-spacing:-0.01em;">SIPD Tools</b><span style="font-size:8px;color:' +
                 s +
                 ';font-weight:500;">build version ' +
@@ -2046,7 +2378,7 @@
                 ";background:" +
                 p +
                 ';padding:2px 5px;border-radius:4px;text-transform:uppercase;letter-spacing:0.03em;text-align:center;display:inline-block;">Awal</span><span id="sipd-lbl1" style="font-size:11px;font-weight:600;color:' +
-                l +
+                d +
                 ';overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">-</span></div><button id="sipd-btn-scan-a" style="padding:5px 10px;background:' +
                 f +
                 ';color:white;border:none;border-radius:5px;font-weight:600;cursor:pointer;font-size:10px;line-height:1.4;box-shadow:0 1px 2px 0 rgba(0,0,0,0.05);transition:background 0.15s,transform 0.1s;white-space:nowrap;">Ambil Data</button></div><div style="display:flex;align-items:center;justify-content:space-between;background:' +
@@ -2058,7 +2390,7 @@
                 ";background:" +
                 u +
                 ';padding:2px 5px;border-radius:4px;text-transform:uppercase;letter-spacing:0.03em;text-align:center;display:inline-block;">Akhir</span><span id="sipd-lbl2" style="font-size:11px;font-weight:600;color:' +
-                l +
+                d +
                 ';overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">-</span></div><button id="sipd-btn-scan-b" style="padding:5px 10px;background:' +
                 f +
                 ';color:white;border:none;border-radius:5px;font-weight:600;cursor:pointer;font-size:10px;line-height:1.4;box-shadow:0 1px 2px 0 rgba(0,0,0,0.05);transition:background 0.15s,transform 0.1s;white-space:nowrap;">Ambil Data</button></div><button id="sipd-btn-cmp" disabled style="width:100%;padding:6px 12px;background:' +
@@ -2134,8 +2466,8 @@
                 .addEventListener("click", function () {
                   document.getElementById("sipd-panel").style.display = "none";
                 }),
-              oe(),
-              re());
+              xe(),
+              be());
           }
           function T(e, t, n) {
             var i = document.getElementById(e);
@@ -2155,8 +2487,8 @@
               }));
           }
         })(),
-        oe(),
-        re())
+        xe(),
+        be())
       : (function () {
           var e = document.getElementById("sipd-tog");
           e && e.remove();
@@ -2164,15 +2496,15 @@
           t && t.remove();
         })();
   }
-  function le() {
-    (de(),
-      (se = window.location.pathname),
+  function we() {
+    (ye(),
+      (ve = window.location.pathname),
       setInterval(function () {
-        window.location.pathname !== se &&
-          ((se = window.location.pathname), de());
+        window.location.pathname !== ve &&
+          ((ve = window.location.pathname), ye());
       }, 500),
       window.addEventListener("popstate", function () {
-        ((se = window.location.pathname), setTimeout(de, 100));
+        ((ve = window.location.pathname), setTimeout(ye, 100));
       }),
       window.addEventListener("offline", function () {
         b &&
@@ -2188,10 +2520,10 @@
           ((b.offline = !1),
           console.log("[SIPD] Koneksi kembali — scan dilanjutkan"));
       }),
-      X(),
-      setInterval(X, 3e4));
+      q(),
+      setInterval(q, 3e4));
   }
   "loading" === document.readyState
-    ? document.addEventListener("DOMContentLoaded", le)
-    : le();
+    ? document.addEventListener("DOMContentLoaded", we)
+    : we();
 })();
